@@ -29,6 +29,8 @@ def main():
     changes = []
     try:
         for c in notes:
+            if c.get("curated"):  # hand-maintained entries (e.g. the three Scottish banks share one Numista issuer)
+                continue
             code = issuers.get(c["code"]) or (ISSUERS.get(c["code"]) or [None])[0]
             if not code:
                 continue

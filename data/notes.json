@@ -5887,46 +5887,6 @@
  },
  {
   "iso": null,
-  "country": "Scotland",
-  "cur": "Pound sterling (Scottish banknotes)",
-  "sym": "£",
-  "issuer": "",
-  "region": "Europe",
-  "series": "Current notes",
-  "year": 2021,
-  "mat": "Polymer",
-  "notes": [
-   [
-    10,
-    "#b47664",
-    "Mary Somerville",
-    "Otters, Quotation from poet Norman MacCaig"
-   ],
-   [
-    20,
-    "#594fa5",
-    "Sir Walter Scott",
-    "Forth Bridges., Hologram"
-   ],
-   [
-    50,
-    "#b46465",
-    "Sir Walter Scott",
-    "Falkirk ship lifting wheel"
-   ],
-   [
-    100,
-    "#59afa0",
-    "Sir Walter Scott",
-    "Flora Murray in centre., Female stretcher bearers with soldier and truck outside Covent…"
-   ]
-  ],
-  "map": [],
-  "code": "SCT",
-  "partial": false
- },
- {
-  "iso": null,
   "country": "Northern Ireland",
   "cur": "Pound sterling (Northern Ireland banknotes)",
   "sym": "£",
@@ -5952,5 +5912,1799 @@
   "map": [],
   "code": "NIR",
   "partial": true
+ },
+ {
+  "iso": "KY",
+  "country": "Cayman Islands",
+  "cur": "Cayman Islands dollar",
+  "sym": "CI$",
+  "issuer": "",
+  "region": "Americas",
+  "series": "D series",
+  "year": 2010,
+  "mat": "Paper",
+  "notes": [
+   [
+    1,
+    "#4f6fa8",
+    "Elizabeth II",
+    "—"
+   ],
+   [
+    5,
+    "#3f8a5a",
+    "Elizabeth II",
+    "—"
+   ],
+   [
+    10,
+    "#a33a3a",
+    "Elizabeth II",
+    "—"
+   ],
+   [
+    25,
+    "#8a6a3a",
+    "Elizabeth II",
+    "—"
+   ],
+   [
+    50,
+    "#3a5a9a",
+    "Elizabeth II",
+    "—"
+   ],
+   [
+    100,
+    "#c07a3a",
+    "Elizabeth II",
+    "—"
+   ]
+  ],
+  "map": [
+   "136"
+  ],
+  "code": "KY",
+  "partial": false,
+  "info": "A King Charles III polymer series is being designed; these notes remain current until it is issued."
+ },
+ {
+  "iso": "HT",
+  "country": "Haiti",
+  "cur": "Haitian gourde",
+  "sym": "G",
+  "issuer": "",
+  "region": "Americas",
+  "series": "Bicentennial series",
+  "year": 2004,
+  "mat": "Paper",
+  "notes": [
+   [
+    10,
+    "#8a7fa8",
+    "Sanité Belair",
+    "Fort Cap-Rouge, Jacmel"
+   ],
+   [
+    25,
+    "#c0607a",
+    "Nicolas Geffrard",
+    "Fortress des Platons, Dussis"
+   ],
+   [
+    50,
+    "#c87a9a",
+    "François Capois",
+    "—"
+   ],
+   [
+    100,
+    "#4a6ab0",
+    "Henri Christophe",
+    "Citadelle Laferrière"
+   ],
+   [
+    250,
+    "#c0a040",
+    "Jean-Jacques Dessalines",
+    "Fort Décidé, Marchand"
+   ],
+   [
+    500,
+    "#4a9a5a",
+    "Alexandre Pétion",
+    "Fort Jacques"
+   ],
+   [
+    1000,
+    "#7a5aa0",
+    "Toussaint Louverture",
+    "—"
+   ]
+  ],
+  "map": [
+   "332"
+  ],
+  "code": "HT",
+  "partial": false
+ },
+ {
+  "iso": "GY",
+  "country": "Guyana",
+  "cur": "Guyanese dollar",
+  "sym": "G$",
+  "issuer": "",
+  "region": "Americas",
+  "series": "Current notes",
+  "year": 1996,
+  "mat": "Paper",
+  "notes": [
+   [
+    20,
+    "#8a6aa0",
+    "Kaieteur Falls",
+    "Shipbuilding at Demerara"
+   ],
+   [
+    100,
+    "#4a7ab0",
+    "Map of Guyana",
+    "St George's Cathedral, Georgetown"
+   ],
+   [
+    500,
+    "#8a5a7a",
+    "Map of Guyana",
+    "Public buildings in Georgetown"
+   ],
+   [
+    1000,
+    "#3a8a6a",
+    "Map of Guyana",
+    "Bank of Guyana building"
+   ],
+   [
+    5000,
+    "#3f8a4a",
+    "Map of Guyana",
+    "Rainforest and hoatzin"
+   ]
+  ],
+  "map": [
+   "328"
+  ],
+  "code": "GY",
+  "partial": false
+ },
+ {
+  "iso": "BB",
+  "country": "Barbados",
+  "cur": "Barbadian dollar",
+  "sym": "Bds$",
+  "issuer": "",
+  "region": "Americas",
+  "series": "2022 polymer series",
+  "year": 2022,
+  "mat": "Polymer",
+  "notes": [
+   [
+    2,
+    "#3a7ac0",
+    "John Redman Bovell",
+    "Morgan Lewis Windmill"
+   ],
+   [
+    5,
+    "#3a9a5a",
+    "Sir Frank Worrell",
+    "3Ws Oval, Cave Hill"
+   ],
+   [
+    10,
+    "#8a5a3a",
+    "Charles Duncan O'Neal",
+    "Charles Duncan O'Neal Bridge, Bridgetown"
+   ],
+   [
+    20,
+    "#7a4aa0",
+    "Samuel Jackman Prescod",
+    "—"
+   ],
+   [
+    50,
+    "#c07a3a",
+    "Errol Barrow",
+    "Independence Square, Bridgetown"
+   ],
+   [
+    100,
+    "#9a6a8a",
+    "Sir Grantley Adams",
+    "Grantley Adams International Airport"
+   ]
+  ],
+  "map": [
+   "052"
+  ],
+  "code": "BB",
+  "partial": false
+ },
+ {
+  "iso": null,
+  "country": "Eastern Caribbean",
+  "cur": "East Caribbean dollar",
+  "sym": "EC$",
+  "issuer": "",
+  "region": "Americas",
+  "series": "Polymer series",
+  "year": 2019,
+  "mat": "Polymer",
+  "notes": [
+   [
+    5,
+    "#3a9a6a",
+    "Elizabeth II",
+    "Trafalgar Falls, Dominica"
+   ],
+   [
+    10,
+    "#3a6ab0",
+    "Elizabeth II",
+    "Admiralty Bay, Bequia"
+   ],
+   [
+    20,
+    "#9a4a8a",
+    "Elizabeth II",
+    "Government House, Montserrat"
+   ],
+   [
+    50,
+    "#c08a3a",
+    "Elizabeth II",
+    "Sir K. Dwight Venner; Brimstone Hill, St Kitts"
+   ],
+   [
+    100,
+    "#a8783a",
+    "Elizabeth II",
+    "Sir Arthur Lewis"
+   ]
+  ],
+  "map": [
+   "028",
+   "212",
+   "308",
+   "659",
+   "662",
+   "670",
+   "660",
+   "500"
+  ],
+  "code": "XCD",
+  "partial": false
+ },
+ {
+  "iso": "BA",
+  "country": "Bosnia and Herzegovina",
+  "cur": "Convertible mark",
+  "sym": "KM",
+  "issuer": "",
+  "region": "Europe",
+  "series": "Current notes",
+  "year": 1998,
+  "mat": "Paper",
+  "notes": [
+   [
+    10,
+    "#7a6aa0",
+    "Mehmedalija Mak Dizdar",
+    "Stećak (medieval tombstone)"
+   ],
+   [
+    20,
+    "#8a6a4a",
+    "Antun Branko Šimić",
+    "Stećak (medieval tombstone)"
+   ],
+   [
+    50,
+    "#a05a8a",
+    "Musa Ćazim Ćatić",
+    "—"
+   ],
+   [
+    100,
+    "#8a5a3a",
+    "Nikola Šop",
+    "—"
+   ],
+   [
+    200,
+    "#3a6ab0",
+    "Ivo Andrić",
+    "Bridge on the Drina, Višegrad"
+   ]
+  ],
+  "map": [
+   "070"
+  ],
+  "code": "BA",
+  "partial": false,
+  "info": "10 to 100 KM notes also exist in a Republika Srpska version with different writers; both circulate nationwide."
+ },
+ {
+  "iso": "GE",
+  "country": "Georgia",
+  "cur": "Georgian lari",
+  "sym": "₾",
+  "issuer": "",
+  "region": "Asia",
+  "series": "Current notes",
+  "year": 2016,
+  "mat": "Paper",
+  "notes": [
+   [
+    5,
+    "#a0603a",
+    "Ivane Javakhishvili",
+    "—"
+   ],
+   [
+    10,
+    "#3a7aa0",
+    "Akaki Tsereteli",
+    "—"
+   ],
+   [
+    20,
+    "#a04a5a",
+    "Ilia Chavchavadze",
+    "—"
+   ],
+   [
+    50,
+    "#c0a03a",
+    "Queen Tamar",
+    "—"
+   ],
+   [
+    100,
+    "#6a8a4a",
+    "Shota Rustaveli",
+    "—"
+   ],
+   [
+    200,
+    "#3a5a9a",
+    "Kakutsa Cholokashvili",
+    "—"
+   ]
+  ],
+  "map": [
+   "268"
+  ],
+  "code": "GE",
+  "partial": false
+ },
+ {
+  "iso": "AM",
+  "country": "Armenia",
+  "cur": "Armenian dram",
+  "sym": "֏",
+  "issuer": "",
+  "region": "Asia",
+  "series": "Third series",
+  "year": 2018,
+  "mat": "Paper & polymer",
+  "notes": [
+   [
+    1000,
+    "#7a5aa0",
+    "Paruyr Sevak",
+    "Sevak house-museum, Zangakatun"
+   ],
+   [
+    2000,
+    "#3a7ab0",
+    "Tigran Petrosian",
+    "—"
+   ],
+   [
+    5000,
+    "#3a8a5a",
+    "William Saroyan",
+    "—"
+   ],
+   [
+    10000,
+    "#6a6a9a",
+    "Komitas",
+    "Gevorkian Seminary, Vagharshapat"
+   ],
+   [
+    20000,
+    "#c0903a",
+    "Ivan Aivazovsky",
+    "Aivazovsky National Art Gallery, Feodosia"
+   ],
+   [
+    50000,
+    "#a05a3a",
+    "Saint Gregory the Illuminator",
+    "—"
+   ]
+  ],
+  "map": [
+   "051"
+  ],
+  "code": "AM",
+  "partial": false
+ },
+ {
+  "iso": "AF",
+  "country": "Afghanistan",
+  "cur": "Afghan afghani",
+  "sym": "؋",
+  "issuer": "",
+  "region": "Asia",
+  "series": "2002 series",
+  "year": 2002,
+  "mat": "Paper",
+  "notes": [
+   [
+    10,
+    "#c08a3a",
+    "Mausoleum of Mirwais Khan Hotak",
+    "Paghman memorial arch"
+   ],
+   [
+    20,
+    "#a05a5a",
+    "Mausoleum of Sultan Mahmud, Ghazni",
+    "Citadel"
+   ],
+   [
+    50,
+    "#3a7a6a",
+    "Shah-Do Shamshira Mosque, Kabul",
+    "Hindu Kush mountains"
+   ],
+   [
+    100,
+    "#7a5aa0",
+    "Pul-e Khishti Mosque, Kabul",
+    "Bost Fortress, Helmand"
+   ],
+   [
+    500,
+    "#3a5ab0",
+    "Great Mosque of Herat",
+    "Kandahar International Airport tower"
+   ],
+   [
+    1000,
+    "#c0703a",
+    "Shrine of Ali, Mazar-i-Sharif",
+    "Tomb of Ahmad Shah Durrani"
+   ]
+  ],
+  "map": [
+   "004"
+  ],
+  "code": "AF",
+  "partial": false
+ },
+ {
+  "iso": "UZ",
+  "country": "Uzbekistan",
+  "cur": "Uzbekistani som",
+  "sym": "so'm",
+  "issuer": "",
+  "region": "Asia",
+  "series": "Great Silk Road series",
+  "year": 2021,
+  "mat": "Paper",
+  "notes": [
+   [
+    2000,
+    "#a04a7a",
+    "Ark fortress, Bukhara",
+    "Ruins of Paikend"
+   ],
+   [
+    5000,
+    "#5a8a4a",
+    "Sher-Dor Madrasah, Samarkand",
+    "Afrasiab"
+   ],
+   [
+    10000,
+    "#7a5a9a",
+    "Kukeldash Madrasah, Tashkent",
+    "Shosh Tepa"
+   ],
+   [
+    20000,
+    "#3a7a9a",
+    "—",
+    "—"
+   ],
+   [
+    50000,
+    "#8a5aa0",
+    "—",
+    "—"
+   ],
+   [
+    100000,
+    "#a05a5a",
+    "—",
+    "—"
+   ],
+   [
+    200000,
+    "#3a9a9a",
+    "Khudoyar Khan Palace, Kokand",
+    "Akhsikent archaeological site"
+   ]
+  ],
+  "map": [
+   "860"
+  ],
+  "code": "UZ",
+  "partial": false
+ },
+ {
+  "iso": "TJ",
+  "country": "Tajikistan",
+  "cur": "Tajikistani somoni",
+  "sym": "SM",
+  "issuer": "",
+  "region": "Asia",
+  "series": "Current notes",
+  "year": 1999,
+  "mat": "Paper",
+  "notes": [
+   [
+    1,
+    "#5a7a9a",
+    "Mirzo Tursunzoda",
+    "—"
+   ],
+   [
+    3,
+    "#8a6a4a",
+    "Shirinsho Shotemur",
+    "—"
+   ],
+   [
+    5,
+    "#3a6ab0",
+    "Sadriddin Ayni",
+    "—"
+   ],
+   [
+    10,
+    "#a04a4a",
+    "Mir Sayyid Ali Hamadani",
+    "—"
+   ],
+   [
+    20,
+    "#8a6a3a",
+    "Avicenna",
+    "—"
+   ],
+   [
+    50,
+    "#5a5a9a",
+    "Bobojon Gafurov",
+    "—"
+   ],
+   [
+    100,
+    "#3a8a5a",
+    "Ismoil Somoni",
+    "—"
+   ],
+   [
+    200,
+    "#7a5aa0",
+    "Nusratullo Maxsum",
+    "—"
+   ],
+   [
+    500,
+    "#c07a3a",
+    "Rudaki",
+    "—"
+   ]
+  ],
+  "map": [
+   "762"
+  ],
+  "code": "TJ",
+  "partial": false
+ },
+ {
+  "iso": "TM",
+  "country": "Turkmenistan",
+  "cur": "Turkmenistani manat",
+  "sym": "m",
+  "issuer": "",
+  "region": "Asia",
+  "series": "2020 series",
+  "year": 2020,
+  "mat": "Paper",
+  "notes": [
+   [
+    1,
+    "#7a8a5a",
+    "Togrul Beg",
+    "—"
+   ],
+   [
+    5,
+    "#3a8a6a",
+    "Soltan Sanjar",
+    "—"
+   ],
+   [
+    10,
+    "#8a5a3a",
+    "Gorogly Beg",
+    "—"
+   ],
+   [
+    20,
+    "#5a7ab0",
+    "Magtymguly Pyragy",
+    "—"
+   ],
+   [
+    50,
+    "#a05a7a",
+    "Gorkut Ata",
+    "—"
+   ],
+   [
+    100,
+    "#3a6a9a",
+    "Oguz Han",
+    "—"
+   ]
+  ],
+  "map": [
+   "795"
+  ],
+  "code": "TM",
+  "partial": false
+ },
+ {
+  "iso": "KP",
+  "country": "North Korea",
+  "cur": "North Korean won",
+  "sym": "₩",
+  "issuer": "",
+  "region": "Asia",
+  "series": "2008 series",
+  "year": 2008,
+  "mat": "Paper",
+  "notes": [
+   [
+    200,
+    "#5a7a9a",
+    "Chollima Statue, Pyongyang",
+    "—"
+   ],
+   [
+    500,
+    "#7a8a5a",
+    "Arch of Triumph, Pyongyang",
+    "—"
+   ],
+   [
+    1000,
+    "#4a7a8a",
+    "Kim Jong Suk's birthplace, Hoeryong",
+    "Lake Samji"
+   ],
+   [
+    2000,
+    "#5a6a9a",
+    "Log cabin at Mount Paektu",
+    "Mount Paektu"
+   ],
+   [
+    5000,
+    "#a06a5a",
+    "Kim Il Sung's birthplace, Mangyongdae",
+    "International Friendship Exhibition, Myohyang-san"
+   ]
+  ],
+  "map": [
+   "408"
+  ],
+  "code": "KP",
+  "partial": false
+ },
+ {
+  "iso": "BH",
+  "country": "Bahrain",
+  "cur": "Bahraini dinar",
+  "sym": "BD",
+  "issuer": "",
+  "region": "Middle East",
+  "series": "Fourth issue (upgraded)",
+  "year": 2016,
+  "mat": "Paper",
+  "notes": [
+   [
+    0.5,
+    "#7a6a4a",
+    "—",
+    "—"
+   ],
+   [
+    1,
+    "#8a5a7a",
+    "—",
+    "—"
+   ],
+   [
+    5,
+    "#3a6ab0",
+    "—",
+    "—"
+   ],
+   [
+    10,
+    "#3a8a5a",
+    "—",
+    "—"
+   ],
+   [
+    20,
+    "#c07a3a",
+    "King Hamad bin Isa Al Khalifa",
+    "Al-Fateh Grand Mosque"
+   ]
+  ],
+  "map": [
+   "048"
+  ],
+  "code": "BH",
+  "partial": false
+ },
+ {
+  "iso": "YE",
+  "country": "Yemen",
+  "cur": "Yemeni rial",
+  "sym": "﷼",
+  "issuer": "",
+  "region": "Middle East",
+  "series": "Current notes",
+  "year": 2017,
+  "mat": "Paper",
+  "notes": [
+   [
+    100,
+    "#a05a5a",
+    "—",
+    "—"
+   ],
+   [
+    200,
+    "#3a7a6a",
+    "—",
+    "—"
+   ],
+   [
+    250,
+    "#5a6a9a",
+    "Al-Saleh Mosque, Sana'a",
+    "—"
+   ],
+   [
+    500,
+    "#7a5aa0",
+    "Dar al-Hajar (Rock Palace)",
+    "—"
+   ],
+   [
+    1000,
+    "#8a6a3a",
+    "Seiyun Palace",
+    "—"
+   ]
+  ],
+  "map": [
+   "887"
+  ],
+  "code": "YE",
+  "partial": false,
+  "info": "The Aden central bank and authorities in Sana'a issue different notes; the rial is the same currency."
+ },
+ {
+  "iso": "DZ",
+  "country": "Algeria",
+  "cur": "Algerian dinar",
+  "sym": "DA",
+  "issuer": "",
+  "region": "Africa",
+  "series": "Current notes",
+  "year": 2022,
+  "mat": "Paper",
+  "notes": [
+   [
+    500,
+    "#7a5aa0",
+    "—",
+    "—"
+   ],
+   [
+    1000,
+    "#8a5a3a",
+    "—",
+    "—"
+   ],
+   [
+    2000,
+    "#3a8a8a",
+    "Emir Abdelkader; Martyrs' Memorial",
+    "Djamaa El Djazaïr; Hoggar mountains"
+   ]
+  ],
+  "map": [
+   "012"
+  ],
+  "code": "DZ",
+  "partial": false
+ },
+ {
+  "iso": "LY",
+  "country": "Libya",
+  "cur": "Libyan dinar",
+  "sym": "LD",
+  "issuer": "",
+  "region": "Africa",
+  "series": "Current notes",
+  "year": 2025,
+  "mat": "Paper & polymer",
+  "notes": [
+   [
+    5,
+    "#7a5aa0",
+    "Leptis Magna",
+    "—"
+   ],
+   [
+    10,
+    "#3a7a5a",
+    "—",
+    "—"
+   ],
+   [
+    20,
+    "#a05a3a",
+    "—",
+    "—"
+   ]
+  ],
+  "map": [
+   "434"
+  ],
+  "code": "LY",
+  "partial": false,
+  "info": "The 50-dinar note was withdrawn in 2025."
+ },
+ {
+  "iso": "GH",
+  "country": "Ghana",
+  "cur": "Ghanaian cedi",
+  "sym": "GH₵",
+  "issuer": "",
+  "region": "Africa",
+  "series": "Heritage Series",
+  "year": 2026,
+  "mat": "Paper",
+  "notes": [
+   [
+    1,
+    "#8a6a4a",
+    "Agnes Oforiwaa Tagoe-Quarcoopome",
+    "Makola Market"
+   ],
+   [
+    2,
+    "#3a8a5a",
+    "Cardinal Peter Poreku Dery",
+    "Larabanga Mosque"
+   ],
+   [
+    5,
+    "#3a6ab0",
+    "James Emman Kwegyir Aggrey",
+    "Achimota School"
+   ],
+   [
+    10,
+    "#a04a4a",
+    "Justice Annie Jiagge",
+    "Supreme Court"
+   ],
+   [
+    20,
+    "#c0a03a",
+    "Ephraim Amu",
+    "National Theatre, Accra"
+   ],
+   [
+    50,
+    "#7a5aa0",
+    "Theodosia Salome Okoh",
+    "Jubilee House"
+   ],
+   [
+    100,
+    "#c07a3a",
+    "Kofi Annan",
+    "Kofi Annan International Peacekeeping Training Centre"
+   ],
+   [
+    200,
+    "#7a7a7a",
+    "Kwame Nkrumah",
+    "Kwame Nkrumah Memorial Park"
+   ]
+  ],
+  "map": [
+   "288"
+  ],
+  "code": "GH",
+  "partial": false,
+  "info": "The Heritage Series enters circulation on 1 December 2026. Earlier cedi notes remain legal tender."
+ },
+ {
+  "iso": "RW",
+  "country": "Rwanda",
+  "cur": "Rwandan franc",
+  "sym": "FRw",
+  "issuer": "",
+  "region": "Africa",
+  "series": "Current notes",
+  "year": 2024,
+  "mat": "Paper",
+  "notes": [
+   [
+    500,
+    "#8a6a4a",
+    "Muregeya suspension footbridge",
+    "Students with laptops"
+   ],
+   [
+    1000,
+    "#3a6ab0",
+    "—",
+    "Golden monkey, Volcanoes National Park"
+   ],
+   [
+    2000,
+    "#7a5aa0",
+    "Kibuye and Lake Kivu",
+    "Roasted coffee beans"
+   ],
+   [
+    5000,
+    "#9a7ab0",
+    "Kigali Convention Centre",
+    "Basket inside a traditional house"
+   ]
+  ],
+  "map": [
+   "646"
+  ],
+  "code": "RW",
+  "partial": false
+ },
+ {
+  "iso": "SO",
+  "country": "Somalia",
+  "cur": "Somali shilling",
+  "sym": "Sh.So.",
+  "issuer": "",
+  "region": "Africa",
+  "series": "1990 issue",
+  "year": 1990,
+  "mat": "Paper",
+  "notes": [
+   [
+    1000,
+    "#7a5a8a",
+    "—",
+    "—"
+   ]
+  ],
+  "map": [
+   "706"
+  ],
+  "code": "SO",
+  "partial": false,
+  "info": "No new notes have been issued since 1991; a new series is planned."
+ },
+ {
+  "iso": "DJ",
+  "country": "Djibouti",
+  "cur": "Djiboutian franc",
+  "sym": "Fdj",
+  "issuer": "",
+  "region": "Africa",
+  "series": "Current notes",
+  "year": 2005,
+  "mat": "Paper",
+  "notes": [
+   [
+    1000,
+    "#a05a3a",
+    "Ali Ahmed Oudoum",
+    "Port of Djibouti"
+   ],
+   [
+    2000,
+    "#3a5a9a",
+    "—",
+    "Presidential Palace; camel caravan"
+   ],
+   [
+    5000,
+    "#7a6a4a",
+    "—",
+    "—"
+   ],
+   [
+    10000,
+    "#3a8a8a",
+    "Hassan Gouled Aptidon; manta ray",
+    "Central Bank of Djibouti"
+   ]
+  ],
+  "map": [
+   "262"
+  ],
+  "code": "DJ",
+  "partial": false
+ },
+ {
+  "iso": "ER",
+  "country": "Eritrea",
+  "cur": "Eritrean nakfa",
+  "sym": "Nfk",
+  "issuer": "",
+  "region": "Africa",
+  "series": "2015 issue",
+  "year": 2015,
+  "mat": "Paper",
+  "notes": [
+   [
+    1,
+    "#5a8a4a",
+    "Eritrean people; flag raising",
+    "—"
+   ],
+   [
+    5,
+    "#8a6a4a",
+    "Eritrean people; flag raising",
+    "Sycamore fig tree, Segeneiti"
+   ],
+   [
+    10,
+    "#3a6a9a",
+    "Eritrean people; flag raising",
+    "Eritrean railway"
+   ],
+   [
+    20,
+    "#8a6a3a",
+    "Eritrean people; flag raising",
+    "Farming scenes"
+   ],
+   [
+    50,
+    "#a05a5a",
+    "Eritrean people; flag raising",
+    "Cargo ships, port of Massawa"
+   ],
+   [
+    100,
+    "#7a5aa0",
+    "Eritrean people; flag raising",
+    "—"
+   ]
+  ],
+  "map": [
+   "232"
+  ],
+  "code": "ER",
+  "partial": false
+ },
+ {
+  "iso": "MZ",
+  "country": "Mozambique",
+  "cur": "Mozambican metical",
+  "sym": "MT",
+  "issuer": "",
+  "region": "Africa",
+  "series": "Samora Machel series",
+  "year": 2017,
+  "mat": "Paper & polymer",
+  "notes": [
+   [
+    20,
+    "#7a5aa0",
+    "Samora Machel",
+    "Black rhinoceros"
+   ],
+   [
+    50,
+    "#c08a3a",
+    "Samora Machel",
+    "Greater kudu"
+   ],
+   [
+    100,
+    "#3a8a5a",
+    "Samora Machel",
+    "Giraffes"
+   ],
+   [
+    200,
+    "#3a6ab0",
+    "Samora Machel",
+    "Lions"
+   ],
+   [
+    500,
+    "#8a5aa0",
+    "Samora Machel",
+    "African buffalo"
+   ],
+   [
+    1000,
+    "#3a7a4a",
+    "Samora Machel",
+    "African elephants"
+   ]
+  ],
+  "map": [
+   "508"
+  ],
+  "code": "MZ",
+  "partial": false
+ },
+ {
+  "iso": "LS",
+  "country": "Lesotho",
+  "cur": "Lesotho loti",
+  "sym": "L",
+  "issuer": "",
+  "region": "Africa",
+  "series": "Modified issue",
+  "year": 2021,
+  "mat": "Paper",
+  "notes": [
+   [
+    10,
+    "#c04a3a",
+    "Moshoeshoe II, Letsie III, Moshoeshoe I",
+    "Cosmos flowers"
+   ],
+   [
+    20,
+    "#7a6ab0",
+    "Moshoeshoe II, Letsie III, Moshoeshoe I",
+    "Basotho huts"
+   ],
+   [
+    50,
+    "#a05a7a",
+    "Moshoeshoe II, Letsie III, Moshoeshoe I",
+    "Horsemen"
+   ],
+   [
+    100,
+    "#3a8a5a",
+    "Moshoeshoe II, Letsie III, Moshoeshoe I",
+    "Shepherd with sheep"
+   ],
+   [
+    200,
+    "#8a6a3a",
+    "Moshoeshoe II, Letsie III, Moshoeshoe I",
+    "Man on horseback"
+   ]
+  ],
+  "map": [
+   "426"
+  ],
+  "code": "LS",
+  "partial": false
+ },
+ {
+  "iso": "SC",
+  "country": "Seychelles",
+  "cur": "Seychellois rupee",
+  "sym": "SR",
+  "issuer": "",
+  "region": "Africa",
+  "series": "2016 series",
+  "year": 2016,
+  "mat": "Paper",
+  "notes": [
+   [
+    25,
+    "#3a6ab0",
+    "Seychelles magpie robin",
+    "Seychelles blue pigeon"
+   ],
+   [
+    50,
+    "#3a8a5a",
+    "Seychelles black parrot",
+    "—"
+   ],
+   [
+    100,
+    "#a04a4a",
+    "Seychelles paradise flycatcher",
+    "Aldabra banded snail; Seychelles sunbird"
+   ],
+   [
+    500,
+    "#c0a03a",
+    "Seychelles kestrel",
+    "—"
+   ]
+  ],
+  "map": [
+   "690"
+  ],
+  "code": "SC",
+  "partial": false
+ },
+ {
+  "iso": "CV",
+  "country": "Cape Verde",
+  "cur": "Cape Verdean escudo",
+  "sym": "Esc",
+  "issuer": "",
+  "region": "Africa",
+  "series": "2014 series",
+  "year": 2014,
+  "mat": "Paper & polymer",
+  "notes": [
+   [
+    200,
+    "#3a8a8a",
+    "Henrique Teixeira de Sousa",
+    "—"
+   ],
+   [
+    500,
+    "#7a5aa0",
+    "Jorge Barbosa",
+    "—"
+   ],
+   [
+    1000,
+    "#a05a3a",
+    "Codé di Dona",
+    "Ferrinho"
+   ],
+   [
+    2000,
+    "#3a6a9a",
+    "Cesária Évora",
+    "Violin; sun over the ocean"
+   ],
+   [
+    5000,
+    "#8a6a3a",
+    "Aristides Pereira",
+    "—"
+   ]
+  ],
+  "map": [
+   "132"
+  ],
+  "code": "CV",
+  "partial": false
+ },
+ {
+  "iso": null,
+  "country": "West African CFA franc zone",
+  "cur": "West African CFA franc",
+  "sym": "CFA",
+  "issuer": "",
+  "region": "Africa",
+  "series": "2003 series",
+  "year": 2003,
+  "mat": "Paper",
+  "notes": [
+   [
+    500,
+    "#7a6a4a",
+    "Hippopotamuses",
+    "Health and agriculture"
+   ],
+   [
+    1000,
+    "#8a5a3a",
+    "—",
+    "Education and health"
+   ],
+   [
+    2000,
+    "#3a6a9a",
+    "Grouper",
+    "Transport"
+   ],
+   [
+    5000,
+    "#3a8a5a",
+    "—",
+    "Industry and wildlife"
+   ],
+   [
+    10000,
+    "#a05a5a",
+    "Mask and birds",
+    "New technology and distance learning"
+   ]
+  ],
+  "map": [
+   "204",
+   "854",
+   "384",
+   "624",
+   "466",
+   "562",
+   "686",
+   "768"
+  ],
+  "code": "XOF",
+  "partial": false
+ },
+ {
+  "iso": null,
+  "country": "Central African CFA franc zone",
+  "cur": "Central African CFA franc",
+  "sym": "FCFA",
+  "issuer": "",
+  "region": "Africa",
+  "series": "Type 2020",
+  "year": 2022,
+  "mat": "Paper",
+  "notes": [
+   [
+    500,
+    "#7a7a5a",
+    "CEMAC regional integration motifs",
+    "Modern agriculture"
+   ],
+   [
+    1000,
+    "#3a7ab0",
+    "CEMAC regional integration motifs",
+    "Health"
+   ],
+   [
+    2000,
+    "#3a8a5a",
+    "CEMAC regional integration motifs",
+    "Protecting the environment"
+   ],
+   [
+    5000,
+    "#8a5aa0",
+    "CEMAC regional integration motifs; BEAC headquarters",
+    "—"
+   ],
+   [
+    10000,
+    "#a05a3a",
+    "CEMAC regional integration motifs; BEAC headquarters",
+    "—"
+   ]
+  ],
+  "map": [
+   "120",
+   "140",
+   "148",
+   "178",
+   "226",
+   "266"
+  ],
+  "code": "XAF",
+  "partial": false
+ },
+ {
+  "iso": "SB",
+  "country": "Solomon Islands",
+  "cur": "Solomon Islands dollar",
+  "sym": "SI$",
+  "issuer": "",
+  "region": "Oceania",
+  "series": "Current notes",
+  "year": 2013,
+  "mat": "Paper & polymer",
+  "notes": [
+   [
+    5,
+    "#3a7ab0",
+    "Coat of arms; yellowfin tuna and fishing hook",
+    "Traditional spear fishing"
+   ],
+   [
+    10,
+    "#3a8a5a",
+    "—",
+    "—"
+   ],
+   [
+    20,
+    "#a05a3a",
+    "—",
+    "—"
+   ],
+   [
+    50,
+    "#7a5aa0",
+    "—",
+    "—"
+   ],
+   [
+    100,
+    "#a8843a",
+    "—",
+    "—"
+   ]
+  ],
+  "map": [
+   "090"
+  ],
+  "code": "SB",
+  "partial": false
+ },
+ {
+  "iso": "VU",
+  "country": "Vanuatu",
+  "cur": "Vanuatu vatu",
+  "sym": "VT",
+  "issuer": "",
+  "region": "Oceania",
+  "series": "Polymer series",
+  "year": 2014,
+  "mat": "Polymer",
+  "notes": [
+   [
+    200,
+    "#a06a8a",
+    "Chief holding a spear; conch shell",
+    "Family seated outside a house"
+   ],
+   [
+    500,
+    "#a05a5a",
+    "—",
+    "—"
+   ],
+   [
+    1000,
+    "#8a6a4a",
+    "—",
+    "Agriculture"
+   ],
+   [
+    2000,
+    "#3a8a6a",
+    "—",
+    "Flora and fauna"
+   ],
+   [
+    5000,
+    "#c0903a",
+    "—",
+    "—"
+   ],
+   [
+    10000,
+    "#3a6a9a",
+    "—",
+    "Communication"
+   ]
+  ],
+  "map": [
+   "548"
+  ],
+  "code": "VU",
+  "partial": false
+ },
+ {
+  "iso": "WS",
+  "country": "Samoa",
+  "cur": "Samoan tālā",
+  "sym": "WS$",
+  "issuer": "",
+  "region": "Oceania",
+  "series": "Polymer series",
+  "year": 2023,
+  "mat": "Polymer",
+  "notes": [
+   [
+    5,
+    "#c04a3a",
+    "Sandy beach",
+    "Robert Louis Stevenson's house, Vailima"
+   ],
+   [
+    10,
+    "#3a6ab0",
+    "Samoa rugby sevens team, 2007",
+    "—"
+   ],
+   [
+    20,
+    "#c0903a",
+    "Waterfall",
+    "Manumea (tooth-billed pigeon); teuila flower"
+   ],
+   [
+    50,
+    "#7a5aa0",
+    "Government Building, Matagialalua",
+    "—"
+   ],
+   [
+    100,
+    "#3a8a5a",
+    "Malietoa Tanumafili II",
+    "Mulivai Catholic Cathedral"
+   ]
+  ],
+  "map": [
+   "882"
+  ],
+  "code": "WS",
+  "partial": false
+ },
+ {
+  "iso": "TO",
+  "country": "Tonga",
+  "cur": "Tongan paʻanga",
+  "sym": "T$",
+  "issuer": "",
+  "region": "Oceania",
+  "series": "2023 series",
+  "year": 2023,
+  "mat": "Paper & polymer",
+  "notes": [
+   [
+    2,
+    "#c06a6a",
+    "King Tupou VI",
+    "Whale watching"
+   ],
+   [
+    5,
+    "#7a5aa0",
+    "King Tupou VI",
+    "Haʻamonga ʻa Maui"
+   ],
+   [
+    10,
+    "#3a6ab0",
+    "King Tupou VI",
+    "—"
+   ],
+   [
+    20,
+    "#c0903a",
+    "King Tupou VI",
+    "—"
+   ],
+   [
+    50,
+    "#3a8a5a",
+    "King Tupou VI",
+    "—"
+   ],
+   [
+    100,
+    "#6a6a6a",
+    "King Tupou VI",
+    "Royal Palace"
+   ]
+  ],
+  "map": [
+   "776"
+  ],
+  "code": "TO",
+  "partial": false
+ },
+ {
+  "iso": null,
+  "country": "CFP franc zone (French Pacific)",
+  "cur": "CFP franc",
+  "sym": "₣",
+  "issuer": "",
+  "region": "Oceania",
+  "series": "2014 series",
+  "year": 2014,
+  "mat": "Paper",
+  "notes": [
+   [
+    500,
+    "#3a6ab0",
+    "Tiare flower and Polynesian vegetation",
+    "—"
+   ],
+   [
+    1000,
+    "#c0703a",
+    "Sea turtle and manta ray",
+    "—"
+   ],
+   [
+    5000,
+    "#7a5aa0",
+    "Napoleon fish, nautilus and pearl oyster",
+    "—"
+   ],
+   [
+    10000,
+    "#3a8a5a",
+    "Traditional Polynesian architecture and objects",
+    "—"
+   ]
+  ],
+  "map": [
+   "258",
+   "540",
+   "876"
+  ],
+  "code": "XPF",
+  "partial": false
+ },
+ {
+  "iso": null,
+  "country": "Scotland (Bank of Scotland)",
+  "cur": "Pound sterling (Scottish banknotes)",
+  "sym": "£",
+  "issuer": "Bank of Scotland",
+  "region": "Europe",
+  "series": "Polymer series",
+  "year": 2016,
+  "mat": "Polymer",
+  "notes": [
+   [
+    5,
+    "#3a6ab0",
+    "Sir Walter Scott",
+    "Brig o' Doon; The Mound"
+   ],
+   [
+    10,
+    "#8a5a3a",
+    "Sir Walter Scott",
+    "Glenfinnan Viaduct"
+   ],
+   [
+    20,
+    "#7a4aa0",
+    "Sir Walter Scott",
+    "Forth Bridge"
+   ],
+   [
+    50,
+    "#b04a4a",
+    "Sir Walter Scott",
+    "Falkirk Wheel; The Kelpies"
+   ],
+   [
+    100,
+    "#3a9a9a",
+    "Sir Walter Scott",
+    "—"
+   ]
+  ],
+  "map": [],
+  "code": "SCT",
+  "partial": false,
+  "curated": true
+ },
+ {
+  "iso": null,
+  "country": "Scotland (Royal Bank of Scotland)",
+  "cur": "Pound sterling (Scottish banknotes)",
+  "sym": "£",
+  "issuer": "Royal Bank of Scotland",
+  "region": "Europe",
+  "series": "Polymer series",
+  "year": 2016,
+  "mat": "Polymer",
+  "notes": [
+   [
+    5,
+    "#3a6ab0",
+    "Nan Shepherd",
+    "Atlantic mackerel"
+   ],
+   [
+    10,
+    "#8a5a3a",
+    "Mary Somerville",
+    "Eurasian otters"
+   ],
+   [
+    20,
+    "#7a4aa0",
+    "Kate Cranston",
+    "Red squirrels"
+   ],
+   [
+    50,
+    "#b04a4a",
+    "Flora Stevenson",
+    "—"
+   ],
+   [
+    100,
+    "#3a9a9a",
+    "Dr Flora Murray",
+    "Stretcher bearers at Endell Street Military Hospital"
+   ]
+  ],
+  "map": [],
+  "code": "RBS",
+  "partial": false,
+  "curated": true
+ },
+ {
+  "iso": null,
+  "country": "Scotland (Clydesdale Bank)",
+  "cur": "Pound sterling (Scottish banknotes)",
+  "sym": "£",
+  "issuer": "Clydesdale Bank",
+  "region": "Europe",
+  "series": "Polymer series",
+  "year": 2015,
+  "mat": "Polymer",
+  "notes": [
+   [
+    5,
+    "#3a6ab0",
+    "Sir William Arrol",
+    "Forth Bridge"
+   ],
+   [
+    10,
+    "#8a5a3a",
+    "Robert Burns",
+    "Old and New Towns of Edinburgh"
+   ],
+   [
+    20,
+    "#7a4aa0",
+    "Robert the Bruce",
+    "New Lanark"
+   ]
+  ],
+  "map": [],
+  "code": "CLY",
+  "partial": false,
+  "curated": true
  }
 ]

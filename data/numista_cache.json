@@ -196,8 +196,40 @@
   "SH": "sainte-helene",
   "FO": "feroe",
   "CK": "iles_cook",
-  "SCT": "scotland",
-  "NIR": "northern_ireland"
+  "NIR": "northern_ireland",
+  "KY": "iles_caimanes",
+  "HT": "haiti",
+  "GY": "guyana",
+  "BB": "barbade",
+  "XCD": "oeco",
+  "BA": "bosnie-herzegovine",
+  "GE": "georgie",
+  "AM": "armenie",
+  "AF": "afghanistan",
+  "UZ": "ouzbekistan",
+  "TJ": "tadjikistan",
+  "TM": "turkmenistan",
+  "KP": "coree_du_nord",
+  "BH": "bahrein",
+  "YE": "yemen",
+  "DZ": "algerie",
+  "LY": "libye",
+  "GH": "ghana",
+  "RW": "rwanda",
+  "SO": "somalie",
+  "DJ": "djibouti_period",
+  "ER": "erythree",
+  "MZ": "mozambique",
+  "LS": "lesotho",
+  "SC": "seychelles",
+  "CV": "cap-vert",
+  "XOF": "bceao",
+  "XAF": "beac",
+  "SB": "iles_salomon",
+  "VU": "vanuatu_period",
+  "WS": "samoa",
+  "TO": "tonga",
+  "XPF": "french_pacific"
  },
  "USD-20": {
   "id": 201837,
@@ -12401,102 +12433,6 @@
    "license": "CC BY-NC",
    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.en",
    "description": "Fishing canoe, and God of Te-Rongo"
-  }
- },
- "SCT-10": {
-  "id": 207392,
-  "title": "10 Pounds (Royal Bank Of Scotland)",
-  "years": [
-   2016,
-   2021
-  ],
-  "issuer": "scotland",
-  "score": 9,
-  "obverse": {
-   "picture": "https://en.numista.com/catalogue/photos/scotland/63273a42a1c9c9.25612177-original.jpg",
-   "author": "hex7ech",
-   "license": "CC BY-NC",
-   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.en",
-   "description": "Mary Somerville"
-  },
-  "reverse": {
-   "picture": "https://en.numista.com/catalogue/photos/scotland/63273a4364fa10.25314187-original.jpg",
-   "author": "hex7ech",
-   "license": "CC BY-NC",
-   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.en",
-   "description": "Otters\r\nQuotation from poet Norman MacCaig"
-  }
- },
- "SCT-20": {
-  "id": 220147,
-  "title": "20 Pounds (Bank of Scotland)",
-  "years": [
-   2019,
-   2021
-  ],
-  "issuer": "scotland",
-  "score": 9,
-  "obverse": {
-   "picture": "https://en.numista.com/catalogue/photos/scotland/6505de3d4b4144.70520526-original.jpg",
-   "author": "Pulee78",
-   "license": null,
-   "license_url": null,
-   "description": "Sir Walter Scott at right.\r\nHologram to left with brail bottom left corner.\r\nThistles over bank building in centre."
-  },
-  "reverse": {
-   "picture": "https://en.numista.com/catalogue/photos/scotland/6505de404d3070.92610782-original.jpg",
-   "author": "Pulee78",
-   "license": null,
-   "license_url": null,
-   "description": "Forth Bridges.\r\nHologram on right side of note."
-  }
- },
- "SCT-50": {
-  "id": 287529,
-  "title": "50 Pounds (Bank of Scotland)",
-  "years": [
-   2020,
-   2020
-  ],
-  "issuer": "scotland",
-  "score": 9,
-  "obverse": {
-   "picture": "https://en.numista.com/catalogue/photos/scotland/60c5d1ef955fd4.70980789-original.jpg",
-   "author": "Bank Note Museum",
-   "license": null,
-   "license_url": null,
-   "description": "Sir Walter Scott at right.\r\nHologram to left with brail bottom left corner.\r\nThistles over bank building in centre."
-  },
-  "reverse": {
-   "picture": "https://en.numista.com/catalogue/photos/scotland/60c5d1efcf2ad5.51243949-original.jpg",
-   "author": "Bank Note Museum",
-   "license": null,
-   "license_url": null,
-   "description": "Falkirk ship lifting wheel at left"
-  }
- },
- "SCT-100": {
-  "id": 325051,
-  "title": "100 Pounds (Bank of Scotland)",
-  "years": [
-   2021,
-   2021
-  ],
-  "issuer": "scotland",
-  "score": 9,
-  "obverse": {
-   "picture": "https://en.numista.com/catalogue/photos/scotland/628a1733827094.63260093-original.jpg",
-   "author": "Bank Note Museum",
-   "license": null,
-   "license_url": null,
-   "description": "Sir Walter Scott at right.\r\nThistles over bank building in centre.\r\nHologram to left with Flora Murray, brail in bottom left corner."
-  },
-  "reverse": {
-   "picture": "https://en.numista.com/catalogue/photos/scotland/628a1733ba7096.12096203-original.jpg",
-   "author": "Bank Note Museum",
-   "license": null,
-   "license_url": null,
-   "description": "Flora Murray in centre.\r\nFemale stretcher bearers with soldier and truck outside Covent Garden hospital at left.\r\nFlora Murray writing at desk and stretcher bearers below bank bulding at right."
   }
  },
  "NIR-20": {
