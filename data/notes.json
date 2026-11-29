@@ -7580,53 +7580,6 @@
  },
  {
   "iso": null,
-  "country": "Scotland (Bank of Scotland)",
-  "cur": "Pound sterling (Scottish banknotes)",
-  "sym": "£",
-  "issuer": "Bank of Scotland",
-  "region": "Europe",
-  "series": "Polymer series",
-  "year": 2016,
-  "mat": "Polymer",
-  "notes": [
-   [
-    5,
-    "#3a6ab0",
-    "Sir Walter Scott",
-    "Brig o' Doon; The Mound"
-   ],
-   [
-    10,
-    "#8a5a3a",
-    "Sir Walter Scott",
-    "Glenfinnan Viaduct"
-   ],
-   [
-    20,
-    "#7a4aa0",
-    "Sir Walter Scott",
-    "Forth Bridge"
-   ],
-   [
-    50,
-    "#b04a4a",
-    "Sir Walter Scott",
-    "Falkirk Wheel; The Kelpies"
-   ],
-   [
-    100,
-    "#3a9a9a",
-    "Sir Walter Scott",
-    "—"
-   ]
-  ],
-  "map": [],
-  "code": "SCT",
-  "partial": false,
-  "curated": true
- },
- {
-  "iso": null,
   "country": "Scotland (Royal Bank of Scotland)",
   "cur": "Pound sterling (Scottish banknotes)",
   "sym": "£",

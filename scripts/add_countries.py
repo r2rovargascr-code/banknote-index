@@ -83,7 +83,6 @@ UNIONS = [
  ("XOF","West African CFA franc zone","West African CFA franc","CFA","Africa","West African States",["BJ","BF","CI","GW","ML","NE","SN","TG"]),
  ("XAF","Central African CFA franc zone","Central African CFA franc","FCFA","Africa","Central African States",["CM","CF","TD","CG","GQ","GA"]),
  ("XCD","Eastern Caribbean","East Caribbean dollar","EC$","Americas","Eastern Caribbean States",["AG","DM","GD","KN","LC","VC","AI","MS"]),
- ("SCT","Scotland","Pound sterling (Scottish banknotes)","£","Europe","Scotland",[]),
  ("NIR","Northern Ireland","Pound sterling (Northern Ireland banknotes)","£","Europe","Northern Ireland",[]),
  ("XPF","CFP franc zone (French Pacific)","CFP franc","₣","Oceania","French Pacific Territories",["PF","NC","WF"]),
 ]

@@ -107,6 +107,9 @@ nav button.star{color:var(--acc)}
 #map .sphere{fill:#050505;stroke:#222;stroke-width:.8}
 .tip{position:absolute;pointer-events:none;background:#111;border:1px solid #2a2a2a;padding:8px 12px;font-size:12px;border-radius:4px;display:none;white-space:nowrap}
 .legend{font-size:12px;color:var(--mute);margin-top:14px}
+#mapkey{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:12px;color:var(--mute);margin-top:8px}
+#mapkey .mk{display:inline-flex;align-items:center;gap:7px}
+#mapkey i{width:12px;height:12px;border-radius:2px;display:inline-block}
 
 /* banknote of the year */
 .boty{display:grid;grid-template-columns:1.25fr 1fr;gap:50px;align-items:start}
@@ -201,7 +204,9 @@ footer{border-top:1px solid var(--line);padding:24px 28px 36px;color:#666;font-s
 <section class="view" id="v-map"><div class="sec">
   <div class="label">World map</div>
   <div id="mapbox"><svg id="map"></svg><div class="tip" id="tip"></div><div class="zbtns"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zreset" aria-label="Reset" style="font-size:12px">⟲</button></div></div>
-  <div class="legend">Each country is shaded in the colour of one of its current notes; faded countries use another country's currency. Scroll or pinch to zoom, drag to move, click a country to open it.</div>
+  <div class="legend">Each country is coloured by the currency it uses: countries that share a currency share a colour, and neighbouring countries with different currencies always get different colours. Hover for the currency name. Scroll or pinch to zoom, drag to move, click a country to open it.</div>
+  <div class="label" style="margin-top:22px">Shared currencies</div>
+  <div id="mapkey"></div>
 </div></section>
 
 <section class="view" id="v-all"><div class="sec">
@@ -233,7 +238,7 @@ const SRC = /*SRC*/{};
 const NUM = {"US":"840","GB":"826","JP":"392","CN":"156","IN":"356","CA":"124","AU":"036","NZ":"554","CH":"756","SE":"752","NO":"578","DK":"208","KR":"410","SG":"702","MX":"484","BR":"076","ZA":"710","TR":"792","TH":"764","PH":"608","ID":"360","VN":"704","MY":"458","KE":"404","TW":"158","CO":"170","CW":"531"};
 const EXTRA_IDS={"534":"XCG"};
 /* Places on the map that use another country's currency (not listed on the front page) */
-const USES={"218":"USD","222":"USD","591":"USD","626":"USD","583":"USD","584":"USD","585":"USD","630":"USD","016":"USD","316":"USD","850":"USD","092":"USD","796":"USD","580":"USD",
+const USES={"S. Geo. and the Is.":"GBP","Br. Indian Ocean Ter.":"USD","Pitcairn Is.":"NZD","Niue":"NZD","St. Pierre and Miquelon":"EUR","St-Martin":"EUR","St-Barthélemy":"EUR","Fr. S. Antarctic Lands":"EUR","Åland":"EUR","N. Cyprus":"TRY","Indian Ocean Ter.":"AUD","Heard I. and McDonald Is.":"AUD","Norfolk Island":"AUD","218":"USD","222":"USD","591":"USD","626":"USD","583":"USD","584":"USD","585":"USD","630":"USD","016":"USD","316":"USD","850":"USD","092":"USD","796":"USD","580":"USD",
  "499":"EUR","020":"EUR","492":"EUR","674":"EUR","336":"EUR","Kosovo":"EUR","438":"CHF","296":"AUD","520":"AUD","304":"DKK"};
 const EURO = ["040","056","100","191","196","233","246","250","276","300","372","380","428","440","442","470","528","620","703","705","724"];
 
@@ -257,7 +262,6 @@ const flag=iso=>iso?String.fromCodePoint(...[...iso].map(c=>127397+c.charCodeAt(
 const FLAGSVG={
  PRB:'<rect width="30" height="20" fill="#c8102e"/><rect y="6.7" width="30" height="6.6" fill="#00843d"/>',
  SLS:'<rect width="30" height="20" fill="#fff"/><rect width="30" height="6.7" fill="#00843d"/><rect y="13.3" width="30" height="6.7" fill="#d21034"/><polygon points="15,7.4 15.7,9.4 17.8,9.4 16.1,10.6 16.7,12.6 15,11.4 13.3,12.6 13.9,10.6 12.2,9.4 14.3,9.4" fill="#000"/>',
- SCT:'<rect width="30" height="20" fill="#005eb8"/><path d="M0,0L30,20M30,0L0,20" stroke="#fff" stroke-width="3.2"/>',
  RBS:'<rect width="30" height="20" fill="#005eb8"/><path d="M0,0L30,20M30,0L0,20" stroke="#fff" stroke-width="3.2"/>',
  CLY:'<rect width="30" height="20" fill="#005eb8"/><path d="M0,0L30,20M30,0L0,20" stroke="#fff" stroke-width="3.2"/>',
  NIR:'<rect width="30" height="20" fill="#fff"/><path d="M0,0L30,20M30,0L0,20" stroke="#c8102e" stroke-width="3.2"/>',
@@ -367,6 +371,21 @@ async function renderMap(){
   feats.push({type:"Feature",id:"PS-x",properties:{name:"Palestine",nocur:true},geometry:pal});
   const proj=d3.geoMiller().fitExtent([[6,6],[W-6,H-6]],{type:"FeatureCollection",features:feats}),path=d3.geoPath(proj);
   const byNum={};D.forEach(c=>{if(NUM[c.iso])byNum[NUM[c.iso]]=c;(c.map||[]).forEach(id=>byNum[id]=c)});if(byNum["504"])byNum["732"]=byNum["504"];const sl=D.find(c=>c.code==="SLS");feats.forEach(f=>{if(f.properties.name==="Somaliland"){f.id="SL-x";byNum["SL-x"]=sl}});const eur=D.find(c=>c.code==="EUR");EURO.forEach(n=>byNum[n]=eur);Object.entries(EXTRA_IDS).forEach(([id,code])=>byNum[id]=D.find(c=>c.code===code));
+  // Colour by currency: every country using the same currency gets the same colour, and
+  // neighbouring countries with different currencies never share a colour.
+  const curOf=d=>byNum[d.id]||usesOf(d);
+  const geoms=topo.objects.countries.geometries,nbrs=topojson.neighbors(geoms);
+  const curByGeom=geoms.map(gm=>{const props=gm.properties||{},id=props.name==="Somaliland"?"SL-x":gm.id;return byNum[id]||usesOf({id,properties:props})});
+  const adj={},link=(a,b)=>{if(!a||!b||a===b)return;(adj[a]=adj[a]||new Set).add(b);(adj[b]=adj[b]||new Set).add(a)};
+  nbrs.forEach((list,i)=>list.forEach(j=>link(curByGeom[i]&&curByGeom[i].code,curByGeom[j]&&curByGeom[j].code)));
+  link("PRB","MD");link("PRB","UA");
+  const MAPPAL=["#e6194b","#3cb44b","#ffe119","#4f7cff","#f58231","#a64ce0","#42d4f4","#f032e6","#bfef45","#fabed4","#469990","#dcbeff","#b0742f","#fffac8","#b33a3a","#aaffc3","#8f8f2a","#ffd8b1","#7f9cff","#c8c8c8"];
+  const CCOL={},usedN=MAPPAL.map(()=>0);
+  [...new Set(D.map(c=>c.code))].sort((a,b)=>((adj[b]&&adj[b].size)||0)-((adj[a]&&adj[a].size)||0)||a.localeCompare(b)).forEach(code=>{
+    const bad=new Set([...(adj[code]||[])].map(x=>CCOL[x]).filter(Boolean));let best=-1;
+    MAPPAL.forEach((col,i)=>{if(!bad.has(col)&&(best<0||usedN[i]<usedN[best]))best=i});
+    if(best<0)best=0;CCOL[code]=MAPPAL[best];usedN[best]++});
+  const colOf=c=>c?CCOL[c.code]:null;
   const tip=$("#tip"),box=$("#mapbox");
   const g=svg.append("g");
   const zoom=d3.zoom().scaleExtent([1,10]).translateExtent([[0,0],[W,H]]).on("zoom",e=>g.attr("transform",e.transform));
@@ -376,8 +395,7 @@ async function renderMap(){
   $("#zreset").onclick=()=>svg.transition().duration(300).call(zoom.transform,d3.zoomIdentity);
   g.selectAll("path").data(feats).join("path")
     .attr("d",path).attr("class",d=>"c"+(byNum[d.id]||usesOf(d)?" on":""))
-    .style("fill",d=>{const c=byNum[d.id]||usesOf(d);return c?c.notes[Math.floor(c.notes.length/2)][1]:null})
-    .style("fill-opacity",d=>!byNum[d.id]&&usesOf(d)?.45:null)
+    .style("fill",d=>d.properties.nocur?null:colOf(curOf(d)))
     .on("mousemove",(ev,d)=>{const c=byNum[d.id],r=box.getBoundingClientRect();tip.style.display="block";tip.style.left=(ev.clientX-r.left+14)+"px";tip.style.top=(ev.clientY-r.top+10)+"px";
       if(!d.properties.name){tip.style.display="none";return}
       const u=!c&&usesOf(d);if(u){tip.innerHTML=`${esc(d.properties.name)} · <span style="color:#888">uses the ${esc(u.cur)}</span>`;return}
@@ -386,8 +404,10 @@ async function renderMap(){
       tip.innerHTML=c?`${esc(nm)} · <span style="color:#c9a36a">${esc(c.cur)}</span> · ${c.notes.length} notes`:`${esc(d.properties.name)} <span style="color:#666">· not listed yet</span>`})
     .on("mouseleave",()=>tip.style.display="none")
     .on("click",(ev,d)=>{const c=byNum[d.id]||usesOf(d);if(c){tip.style.display="none";go(c.code.toLowerCase())}});
+  const cnt={};feats.forEach(f=>{const c=!f.properties.nocur&&f.id!=="732"&&curOf(f);if(c)cnt[c.code]=(cnt[c.code]||0)+1});
+  $("#mapkey").innerHTML=Object.entries(cnt).filter(([k,n])=>n>1).sort((a,b)=>b[1]-a[1]).map(([k,n])=>{const c=D.find(x=>x.code===k);return `<span class="mk"><i style="background:${CCOL[k]}"></i>${esc(c.cur)} · ${n} countries</span>`}).join("");
   // Western Sahara: hide the line-of-control border inside the territory, draw the 27°40'N boundary dashed
-  const ma=byNum["504"], maCol=ma?ma.notes[Math.floor(ma.notes.length/2)][1]:"#1c1c1c";
+  const maCol=colOf(byNum["504"])||"#1c1c1c";
   g.append("path").datum(topojson.mesh(topo,topo.objects.countries,(a,b)=>(a.id==="504"&&b.id==="732")||(a.id==="732"&&b.id==="504")))
     .attr("d",path).attr("fill","none").attr("stroke",maCol).attr("stroke-width",1.6).style("vector-effect","non-scaling-stroke").style("pointer-events","none");
   const wsLine={type:"LineString",coordinates:[[-13.17,27.667],[-8.667,27.667]]};
@@ -397,7 +417,7 @@ async function renderMap(){
   if(prb){let ring=[[28.45,48.17],[28.75,48.13],[29.05,47.95],[29.25,47.75],[29.35,47.45],[29.55,47.3],[29.7,47.1],[29.9,46.95],[30.13,46.62],[30.05,46.52],[29.75,46.65],[29.55,46.8],[29.42,46.85],[29.25,46.95],[29.15,47.2],[29.05,47.45],[28.9,47.7],[28.7,47.95],[28.45,48.17]];
     let f={type:"Feature",properties:{name:"Transnistria"},geometry:{type:"Polygon",coordinates:[ring]}};
     if(d3.geoArea(f)>2*Math.PI){f.geometry.coordinates=[ring.slice().reverse()]}
-    g.append("path").datum(f).attr("d",path).attr("class","c on").style("fill",prb.notes[Math.floor(prb.notes.length/2)][1]).style("stroke","#fff").style("stroke-width",".4")
+    g.append("path").datum(f).attr("d",path).attr("class","c on").style("fill",colOf(prb)).style("stroke","#fff").style("stroke-width",".4")
       .on("mousemove",(ev)=>{const r=box.getBoundingClientRect();tip.style.display="block";tip.style.left=(ev.clientX-r.left+14)+"px";tip.style.top=(ev.clientY-r.top+10)+"px";tip.innerHTML=`Transnistria · <span style="color:#c9a36a">${esc(prb.cur)}</span> · ${prb.notes.length} notes`})
       .on("mouseleave",()=>tip.style.display="none").on("click",()=>{tip.style.display="none";go("prb")});}
 }
