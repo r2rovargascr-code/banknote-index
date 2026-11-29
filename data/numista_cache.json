@@ -15068,5 +15068,212 @@
    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.en",
    "description": "Crowd of 16 students seated at school desks; map of Sierra Leone."
   }
+ },
+ "KY-1": {
+  "id": 205341,
+  "title": "1 Dollar - Elizabeth II (D Series)",
+  "years": [
+   2010,
+   2024
+  ],
+  "issuer": "iles_caimanes",
+  "score": 1,
+  "obverse": {
+   "picture": "https://en.numista.com/catalogue/photos/iles_caimanes/62d80f14319e67.29299774-original.jpg",
+   "author": "hex7ech",
+   "license": "CC BY-NC",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.en",
+   "description": "Blue on multicolour underprint. Coat of Arms at right centre, fish around, Queen Elizabeth II at right, denominations in opposite corners."
+  },
+  "reverse": {
+   "picture": "https://en.numista.com/catalogue/photos/iles_caimanes/62d80f14d85e41.49046804-original.jpg",
+   "author": "hex7ech",
+   "license": "CC BY-NC",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.en",
+   "description": "Blue on multicolour underprint.\r\nImage of the Bluff on Cayman Brac, Shell left, fish right, denominations opposite corners"
+  }
+ },
+ "KY-5": {
+  "id": 224938,
+  "title": "5 Dollars - Elizabeth II (D Series)",
+  "years": [
+   2010,
+   2018
+  ],
+  "issuer": "iles_caimanes",
+  "score": 1,
+  "obverse": {
+   "picture": "https://en.numista.com/catalogue/photos/iles_caimanes/677bbb2793ff69.13390210-original.jpg",
+   "author": "hex7ech",
+   "license": "CC BY-NC",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.en",
+   "description": "Green on multicolour underprint. Coat of Arms at right centre, Hawksbill Turtle around, Queen Elizabeth II at right, denominations in opposite corners."
+  },
+  "reverse": {
+   "picture": "https://en.numista.com/catalogue/photos/iles_caimanes/677bbb299e8840.48271583-original.jpg",
+   "author": "hex7ech",
+   "license": "CC BY-NC",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.en",
+   "description": "At centre, a pair of Cayman Parrots, conch shell right, denominations opposite corners"
+  }
+ },
+ "KY-10": {
+  "id": 267910,
+  "title": "10 Dollars - Elizabeth II (D Series)",
+  "years": [
+   2010,
+   2018
+  ],
+  "issuer": "iles_caimanes",
+  "score": 1,
+  "obverse": {
+   "picture": "https://en.numista.com/catalogue/photos/iles_caimanes/6013c34c4b1c06.36714464-original.jpg",
+   "author": null,
+   "license": null,
+   "license_url": null,
+   "description": "Red on multicolour underprint. Coat of Arms at right centre, Land Crabs around, Queen Elizabeth II at right, denominations in opposite corners."
+  },
+  "reverse": {
+   "picture": "https://en.numista.com/catalogue/photos/iles_caimanes/6013c34e2f05c2.63169848-original.jpg",
+   "author": null,
+   "license": null,
+   "license_url": null,
+   "description": "At centre, an Orchid, shell right, denominations opposite corners"
+  }
+ },
+ "KY-25": {
+  "id": 287593,
+  "title": "25 Dollars - Elizabeth II (D Series)",
+  "years": [
+   2010,
+   2024
+  ],
+  "issuer": "iles_caimanes",
+  "score": 1,
+  "obverse": {
+   "picture": "https://en.numista.com/catalogue/photos/iles_caimanes/60841056e422c4.25635973-original.jpg",
+   "author": "Bank Note Museum",
+   "license": null,
+   "license_url": null,
+   "description": "Brown on multicolour underprint. Coat of Arms at right centre, shells around, Queen Elizabeth II at right, denominations in opposite corners."
+  },
+  "reverse": {
+   "picture": "https://en.numista.com/catalogue/photos/iles_caimanes/60841057194b45.91259705-original.jpg",
+   "author": "Bank Note Museum",
+   "license": null,
+   "license_url": null,
+   "description": "At centre, a Hawkbill Turtle, angel fish above, shell right, denominations opposite corners"
+  }
+ },
+ "KY-50": {
+  "id": 287598,
+  "title": "50 Dollars - Elizabeth II (D Series)",
+  "years": [
+   2010,
+   2024
+  ],
+  "issuer": "iles_caimanes",
+  "score": 1,
+  "obverse": {
+   "picture": "https://en.numista.com/catalogue/photos/iles_caimanes/66e8ad91b98039.48172646-original.jpg",
+   "author": "iNumis",
+   "license": null,
+   "license_url": null,
+   "description": "Purple on multicolour underprint. Coat of Arms at right centre, stingrays around, Queen Elizabeth II at right, denominations in opposite corners."
+  },
+  "reverse": {
+   "picture": "https://en.numista.com/catalogue/photos/iles_caimanes/66e8ad92400609.54634225-original.jpg",
+   "author": "Katz Coins Notes & Supplies Corp.",
+   "license": null,
+   "license_url": null,
+   "description": "At centre, a Stingray, shell left, denominations opposite corners"
+  }
+ },
+ "KY-100": {
+  "id": 287605,
+  "title": "100 Dollars - Elizabeth II (D Series)",
+  "years": [
+   2010,
+   2024
+  ],
+  "issuer": "iles_caimanes",
+  "score": 1,
+  "obverse": {
+   "picture": "https://en.numista.com/catalogue/photos/iles_caimanes/6689b593d0f045.27056630-original.jpg",
+   "author": null,
+   "license": "CC BY-NC",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.en",
+   "description": "Red on multicolour underprint. Coat of Arms at right centre, sailing ship, Queen Elizabeth II at right, denominations in opposite corners."
+  },
+  "reverse": {
+   "picture": "https://en.numista.com/catalogue/photos/iles_caimanes/6689b594da8519.54816369-original.jpg",
+   "author": null,
+   "license": "CC BY-NC",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.en",
+   "description": "At centre, George Town, shell left, denominations opposite corners"
+  }
+ },
+ "HT-10": {
+  "id": 203899,
+  "title": "10 Gourdes (Bicentennial of Haiti's Independence; paper)",
+  "years": [
+   2004,
+   2021
+  ],
+  "issuer": "haiti",
+  "score": 5,
+  "obverse": {
+   "picture": "https://en.numista.com/catalogue/photos/haiti/63e654f9eebdd2.52607969-original.jpg",
+   "author": "ngdawa",
+   "license": "CC BY-NC-SA",
+   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+   "description": "Portrait of Sanite Belair at left. Battle scene at center."
+  },
+  "reverse": {
+   "picture": "https://en.numista.com/catalogue/photos/haiti/63e654fd4667d9.23431925-original.jpg",
+   "author": "ngdawa",
+   "license": "CC BY-NC-SA",
+   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+   "description": "Fort Cap-Rouge in Jacmel at center."
+  }
+ },
+ "SCT-5": {
+  "none": true
+ },
+ "SCT-10": {
+  "none": true
+ },
+ "SCT-20": {
+  "none": true
+ },
+ "SCT-50": {
+  "none": true
+ },
+ "SCT-100": {
+  "none": true
+ },
+ "RBS-5": {
+  "none": true
+ },
+ "RBS-10": {
+  "none": true
+ },
+ "RBS-20": {
+  "none": true
+ },
+ "RBS-50": {
+  "none": true
+ },
+ "RBS-100": {
+  "none": true
+ },
+ "CLY-5": {
+  "none": true
+ },
+ "CLY-10": {
+  "none": true
+ },
+ "CLY-20": {
+  "none": true
  }
 }
