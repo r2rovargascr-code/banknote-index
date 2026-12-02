@@ -1,0 +1,67 @@
+- United States 1: linked to Numista entry 201805 for its photo
+- **Uruguay 200**: new denomination added (200 Pesos Uruguayos) - <https://en.numista.com/208334>
+- **Cuba 3**: new denomination added (3 Pesos) - <https://en.numista.com/205114>
+- **Bahamas 10**: new design (10 Dollars (Grey), 2026) - <https://en.numista.com/621457>
+- **Hungary 500**: new denomination added (500 Forint) - <https://en.numista.com/201619>
+- **Romania 500**: new denomination added (500 Lei (COA with crown)) - <https://en.numista.com/396850>
+- **Ukraine 20**: new design (20 Hryven (Glory to Ukraine), 2025) - <https://en.numista.com/483856>
+- **Macau 50**: new design (50 Patacas (Banco Nacional Ultramarino), 2025) - <https://en.numista.com/456477>
+- **Macau 100**: new design (100 Patacas (Banco Nacional Ultramarino), 2025) - <https://en.numista.com/456476>
+- **Bangladesh 20**: new design (20 Taka, 2025) - <https://en.numista.com/470640>
+- **Bangladesh 50**: new design (50 Taka, 2025) - <https://en.numista.com/470638>
+- **Bangladesh 100**: new design (100 Taka, 2025) - <https://en.numista.com/480786>
+- **Nepal 50**: new denomination added (50 Rupees) - <https://en.numista.com/204036>
+- **Nepal 100**: new denomination added (100 Rupees) - <https://en.numista.com/204043>
+- **Maldives 20**: new design (20 Rufiyaa (with Rufiyaa Sign), 2025) - <https://en.numista.com/559986>
+- **Iran 50**: new design (50 Tomans / 500 000 Rials, 2025) - <https://en.numista.com/487573>
+- **Syria 10**: new denomination added (10 Syrian Pounds) - <https://en.numista.com/553416>
+- **Syria 25**: new denomination added (25 Syrian Pounds) - <https://en.numista.com/548848>
+- **Syria 50**: new denomination added (50 Syrian Pounds) - <https://en.numista.com/548849>
+- **Syria 100**: new denomination added (100 Syrian Pounds) - <https://en.numista.com/548850>
+- **Syria 200**: new denomination added (200 Syrian Pounds) - <https://en.numista.com/548851>
+- **Syria 500**: new denomination added (500 Syrian Pounds) - <https://en.numista.com/548854>
+- **Tunisia 5**: new denomination added (5 Dinars) - <https://en.numista.com/327280>
+- **Tunisia 20**: new denomination added (20 Dinars) - <https://en.numista.com/207353>
+- **Tunisia 50**: new denomination added (50 Dinars) - <https://en.numista.com/327281>
+- **Uganda 1000**: new denomination added (1000 Shillings) - <https://en.numista.com/203869>
+- **Uganda 2000**: new denomination added (2000 Shillings) - <https://en.numista.com/208857>
+- **Uganda 20000**: new denomination added (20 000 Shillings) - <https://en.numista.com/214426>
+- **Uganda 50000**: new denomination added (50 000 Shillings) - <https://en.numista.com/211122>
+- **Burundi 5000**: new denomination added (5000 Francs (Grey)) - <https://en.numista.com/369311>
+- **Zambia 200**: new denomination added (200 Kwacha) - <https://en.numista.com/464547>
+- **Zambia 500**: new denomination added (500 Kwacha) - <https://en.numista.com/464548>
+- **Madagascar 100**: new denomination added (100 Ariary) - <https://en.numista.com/202898>
+- **Madagascar 200**: new denomination added (200 Ariary) - <https://en.numista.com/202900>
+- **Madagascar 5000**: new denomination added (5000 Ariary) - <https://en.numista.com/202993>
+- **Madagascar 10000**: new denomination added (10 000 Ariary) - <https://en.numista.com/203010>
+- **Madagascar 20000**: new denomination added (20 000 Ariary) - <https://en.numista.com/203018>
+- **Sudan 500**: new denomination added (500 Sudanese Pounds) - <https://en.numista.com/552512>
+- **Sudan 2000**: new denomination added (2000 Sudanese Pounds) - <https://en.numista.com/552515>
+- **Comoros 5000**: new design (5000 Francs, 2025) - <https://en.numista.com/551094>
+- **Comoros 10000**: new denomination added (10 000 Francs) - <https://en.numista.com/550964>
+- Guyana 20: linked to Numista entry 202470 for its photo
+- Georgia 100: linked to Numista entry 238252 for its photo
+- Tajikistan 20: linked to Numista entry 315785 for its photo
+- Tajikistan 50: linked to Numista entry 315788 for its photo
+- Tajikistan 100: linked to Numista entry 314823 for its photo
+- **Yemen 200**: new design (200 Rials (Central Bank of Yemen in Sana'a), 2025) - <https://en.numista.com/477014>
+- Libya 10: linked to Numista entry 205130 for its photo
+- **Libya 20**: new design (20 Dinars (Series 2; polymer), 2025) - <https://en.numista.com/466014>
+- Ghana 5: linked to Numista entry 235821 for its photo
+- Ghana 50: linked to Numista entry 235825 for its photo
+- Ghana 100: linked to Numista entry 235826 for its photo
+- Ghana 200: linked to Numista entry 235827 for its photo
+- West African CFA franc zone 500: linked to Numista entry 203873 for its photo
+- West African CFA franc zone 1000: linked to Numista entry 207662 for its photo
+- West African CFA franc zone 2000: linked to Numista entry 206406 for its photo
+- West African CFA franc zone 5000: linked to Numista entry 201716 for its photo
+- West African CFA franc zone 10000: linked to Numista entry 201748 for its photo
+- Central African CFA franc zone 1000: linked to Numista entry 354028 for its photo
+- Central African CFA franc zone 2000: linked to Numista entry 354029 for its photo
+- Central African CFA franc zone 5000: linked to Numista entry 354030 for its photo
+- Central African CFA franc zone 500: linked to Numista entry 353034 for its photo
+- Central African CFA franc zone 10000: linked to Numista entry 354031 for its photo
+- **Solomon Islands 100**: new design (100 Dollars, 2026) - <https://en.numista.com/605796>
+- **Samoa 50**: new design (50 Tālā, 2025) - <https://en.numista.com/538362>
+- **Samoa 100**: new design (100 Tālā, 2025) - <https://en.numista.com/538363>
+- CFP franc zone (French Pacific) 1000: linked to Numista entry 202500 for its photo

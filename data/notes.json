@@ -249,6 +249,12 @@
   "mat": "Paper",
   "notes": [
    [
+    1,
+    "#adba5e",
+    "Obverse side of the 1 Rupee coin, featuring the Lion Capital of the Asoka Column",
+    "Reverse side of the 1 Rupee coin, Sagar Samrat - oil rig., One Rupee – Multilingual…"
+   ],
+   [
     10,
     "#8a5a3a",
     "Mahatma Gandhi",
@@ -283,6 +289,18 @@
     "#8f9184",
     "Mahatma Gandhi",
     "Red Fort"
+   ],
+   [
+    1000,
+    "#ba6f5e",
+    "Black, dark grey, and maroon on pale orange, grey, and tan undeprint",
+    "Scene of wheat plants, a person working on a computer, a satellite, a factory, and an oil…"
+   ],
+   [
+    2000,
+    "#aa4972",
+    "Portrait of Mahatma Gandhi",
+    "A picture of Mangalyaan, Two Thousand Rupees – Multilingual Depiction on Currency Note,…"
    ]
   ],
   "info": "The ₹2000 note was withdrawn from circulation in 2023 and is left out. Notes printed in 2025 carry Governor Sanjay Malhotra's signature."
@@ -694,6 +712,12 @@
     "#e08a3a",
     "Yusof Ishak",
     "Youth"
+   ],
+   [
+    1000,
+    "#b5548c",
+    "Yusof bin Ishak, first president of the Republic of Singapore., Coat of arms of Singapore…",
+    "Views of Parliament House, Istana, and Supreme Court., Lyrics of the Singaporean National…"
    ]
   ],
   "info": "The $2, $5, $10 and $50 are polymer and the $100 is paper. The $1,000 stopped being issued in 2021."
@@ -956,6 +980,12 @@
   "year": 2024,
   "mat": "Paper & polymer",
   "notes": [
+   [
+    20,
+    "#d47844",
+    "Bust of Manuel L",
+    "Banaue Rice Terraces in background, Asian palm civet"
+   ],
    [
     50,
     "#c84a4a",
@@ -1248,6 +1278,12 @@
   "mat": "Paper",
   "notes": [
    [
+    1000,
+    "#bb765d",
+    "Square symbol for blind",
+    "Jorge Eliecer Gaitan with Hand raised next to two quotes:, \"I am not a man, I am a…"
+   ],
+   [
     2000,
     "#3a9a9a",
     "Débora Arango",
@@ -1439,6 +1475,24 @@
   "mat": "Paper",
   "notes": [
    [
+    2,
+    "#ba715e",
+    "Lieutenant General Bartolomé Mitre, Replica of a handwritten manuscript of History of…",
+    "Mitre Museum"
+   ],
+   [
+    5,
+    "#94b758",
+    "General José de San Martín",
+    "South American freedom fighters, From left"
+   ],
+   [
+    10,
+    "#ba765e",
+    "General Manuel Belgrano",
+    "Juana Azurduy de Padilla and Manuel Belgrano on horseback with swords raised to the new…"
+   ],
+   [
     20,
     "#b8605f",
     "Guanaco, flower",
@@ -1449,6 +1503,12 @@
     "#af64b4",
     "Andean Condor",
     "Aconcagua mountain, Map of Argentina, Condor"
+   ],
+   [
+    100,
+    "#9c5eba",
+    "—",
+    "Scene of the Famatina mountain range"
    ],
    [
     200,
@@ -1561,6 +1621,18 @@
     "#839488",
     "José Pedro Varela",
     "Monument to José Pedro Varela"
+   ],
+   [
+    100,
+    "#b77357",
+    "Eduardo Fabini",
+    "Musical Allegory"
+   ],
+   [
+    200,
+    "#777777",
+    "Pedro Figari",
+    "Reproduction of \"Baile Antiguo\", painting by Pedro Figari"
    ],
    [
     500,
@@ -1710,6 +1782,12 @@
   "year": 2020,
   "mat": "Paper",
   "notes": [
+   [
+    1,
+    "#48aa6b",
+    "Jose Maria Orellana, President of Guatemala",
+    "Main building of the Central Bank of Guatemala"
+   ],
    [
     5,
     "#b48964",
@@ -1894,6 +1972,12 @@
     "Olive green printing., Scene of Fidel Castro and Camilo Cienfuegos on victory parade,…"
    ],
    [
+    3,
+    "#777777",
+    "Ernesto \"Che\" Guevara",
+    "Ernesto \"Che\" Guevara harvesting sugar cane, as volunteer"
+   ],
+   [
     5,
     "#86b464",
     "Green printing., Antonio Maceo",
@@ -2052,6 +2136,12 @@
     "#bd7d5b",
     "Red capped cardinal bird, national arms, flag",
     "Central Bank building in Eric Williams Financial Complex, dancer, Red capped cardinal bird"
+   ],
+   [
+    100,
+    "#598cbf",
+    "Greater bird of paradise, arms, flag",
+    "Central Bank building in Eric Williams Financial Complex"
    ]
   ],
   "map": [
@@ -2067,7 +2157,7 @@
   "issuer": "",
   "region": "Americas",
   "series": "Current notes",
-  "year": 2020,
+  "year": 2026,
   "mat": "Paper",
   "notes": [
    [
@@ -2091,8 +2181,8 @@
    [
     10,
     "#405b95",
-    "Red and black serial numbers",
-    "Elbow Reef Lighthouse in Hope Town, Bahamas and flamingoes (Phoenicopteridae sp"
+    "Map of The Bahamas and stylized Central Bank of The Bahamas logo",
+    "Stylized Central Bank of The Bahamas logo and silhouetted flamingos at top"
    ],
    [
     20,
@@ -2212,6 +2302,18 @@
     "#a0704d",
     "Central Bank building in Paramaribo",
     "Bloodwood in the left"
+   ],
+   [
+    200,
+    "#958640",
+    "Central Bank building in Paramaribo",
+    "Green., Tree"
+   ],
+   [
+    500,
+    "#5e95ba",
+    "Central Bank building in Paramaribo",
+    "Purple and multicolor., Tree"
    ]
   ],
   "map": [
@@ -2243,6 +2345,12 @@
     "The reverse side is decorated with a silver denar coin of Boleslaw I the Brave with a…"
    ],
    [
+    50,
+    "#4676a4",
+    "The front of banknote is decorated with a portrait of King Kazimierz III Wielki",
+    "The reverse side is decorated with the White Eagle from the seal of King Kazimierz III…"
+   ],
+   [
     100,
     "#957840",
     "The front of the banknote features a portrait of King Wladyslaw II Jagiello",
@@ -2253,6 +2361,12 @@
     "#b48a64",
     "Golden,brown and tan print",
     "Golden, brown and tan print"
+   ],
+   [
+    500,
+    "#439c74",
+    "Brown, magenta, green and gray print",
+    "On the reverse side is an image of the White Eagle during the reign of Jan III Sobieskie"
    ]
   ],
   "map": [
@@ -2303,9 +2417,15 @@
   "issuer": "",
   "region": "Europe",
   "series": "Current notes",
-  "year": 2017,
+  "year": 2018,
   "mat": "Paper",
   "notes": [
+   [
+    500,
+    "#777777",
+    "See Numista",
+    "See Numista"
+   ],
    [
     1000,
     "#6498b4",
@@ -2350,7 +2470,7 @@
   "issuer": "",
   "region": "Europe",
   "series": "Current notes",
-  "year": 2021,
+  "year": 2022,
   "mat": "Polymer",
   "notes": [
    [
@@ -2394,6 +2514,12 @@
     "#b29c60",
     "Poet Lucian Blaga, poppy flowers, an open book featuring the Autoportret and 9 mai 1895…",
     "The Neolithic statue The thinker of Hamangia, a rainbow, an old water mill, banknote…"
+   ],
+   [
+    500,
+    "#777777",
+    "Poet Mihai Eminescu, lime leaves and flowers, an ink pot and a quill, the coat of arms of…",
+    "Iaşi Unversity Library, a page from Timpul newspaper, banknote denomination in digits and…"
    ]
   ],
   "map": [
@@ -2413,10 +2539,40 @@
   "mat": "Paper",
   "notes": [
    [
+    1,
+    "#deba39",
+    "Volodymyr the Great was a Grand Duke of Kyiv",
+    "In the end of the 10th century the wall system of Kyiv Detynets contained several gates"
+   ],
+   [
+    2,
+    "#ba775e",
+    "Yaroslav the Wise was a Grand Duke of Kyiv",
+    "The Cathedral of St"
+   ],
+   [
+    5,
+    "#5e98ba",
+    "Bohdan Khmelnytskyi is a great hetman of Ukraine, a public figure and a military leader…",
+    "Illyinska Church in Subotiv village was built in 1653 as a Khmelnytskyi family…"
+   ],
+   [
+    10,
+    "#c55255",
+    "Ivan Mazepa served as the Hetman of Zaporizhian Host in 1687–1708",
+    "Kyiv Pechersk Lavra, also known as the Kyiv Monastery of the Caves, is a historic…"
+   ],
+   [
     20,
     "#91b464",
     "Ivan Franko was a prominent Ukrainian writer, critic, translator, opinion journalist,…",
     "Lviv Opera House was built in 1900 to a design by the architect Zygmunt Gorgolewski"
+   ],
+   [
+    50,
+    "#5db3ba",
+    "Mykhailo Hrushevskyi was the founder and president of the Ukrainian People’s Republic,…",
+    "—"
    ],
    [
     100,
@@ -2500,6 +2656,12 @@
     "#a55db1",
     "Mahiloŭ Regional Art Museum named after Pavieł Vasilevič Masleńikaŭ, Denomination left…",
     "The collage devoted to handicraft and urban construction: The Golden Key and the seal of…"
+   ],
+   [
+    500,
+    "#407295",
+    "National Library of the Republic of Belarus in Minsk, Denomination left and below",
+    "The collage devoted to literature: A quill pen, an inkwell, book covers, and a fern leaf,…"
    ]
   ],
   "map": [
@@ -2535,6 +2697,12 @@
     "#8b8f93",
     "Wooden ceiling in Debar/Dibra Town House",
     "Skopje/Skoplje/Shkup"
+   ],
+   [
+    200,
+    "#a56646",
+    "Early medieval bronze fibula",
+    "Artistic elements on the façade of Colorful Mosque, Tetovo"
    ],
    [
     500,
@@ -2631,6 +2799,12 @@
     "Red print., Jón Sigurðsson at his desk and parlimant building to the bottom right"
    ],
    [
+    2000,
+    "#b8af5b",
+    "Yellow and green backprint, with a portrait in brown., Portrait of the painter Jóhannes S",
+    "Yellow, orange and blue print., Jóhannes S"
+   ],
+   [
     5000,
     "#ba915e",
     "Bishop Gísli Þorláksson‘s 3rd wife Ragnheiður Jónsdóttir as the main figure on the print",
@@ -2672,6 +2846,18 @@
     "Map of Azerbaijan and Europe, Qobustan rock hieroglyphs, Denomination below"
    ],
    [
+    10,
+    "#409673",
+    "Old Baku, the Palace of the Shirvanshahs and the Maiden Tower against a background of the…",
+    "Map of Azerbaijan against the background of national carpet ornaments, Denomination above…"
+   ],
+   [
+    20,
+    "#619b42",
+    "Military helmet of the region of Nagorno-Karabakh, sword, and shield, Denomination below",
+    "Map of Azerbaijan against the background of national carpet ornaments, Denomination above…"
+   ],
+   [
     50,
     "#b4ac64",
     "Architectural and scientific elements, Denomination below",
@@ -2682,6 +2868,12 @@
     "#666974",
     "Azeri text",
     "Azeri text"
+   ],
+   [
+    200,
+    "#5e86ba",
+    "Heydər Əliyev Center in Baku, Denomination below",
+    "Map of Azerbaijan and Europe, Denomination below"
    ]
   ],
   "map": [
@@ -2700,6 +2892,12 @@
   "year": 2018,
   "mat": "Paper",
   "notes": [
+   [
+    10,
+    "#b75784",
+    "Colourful geometric design throughout entire note",
+    "Colourful geometric design throughout entire note"
+   ],
    [
     20,
     "#64a0b4",
@@ -2762,14 +2960,14 @@
    [
     50,
     "#b49c64",
-    "Southern Lion",
-    "Kiang Wu History Museum"
+    "Chinese and Portuguese text",
+    "Map of Macau in 1889"
    ],
    [
     100,
     "#6493b4",
-    "Southern Lion",
-    "Tung Sin Tong Historical Archive Exhibition Hall"
+    "Chinese and Portuguese text",
+    "Map of Macau in 1949"
    ],
    [
     500,
@@ -2880,20 +3078,20 @@
    [
     20,
     "#aab464",
-    "At Left-Portrait of Sheikh Mujibur Rahman, shortened as Sheikh Mujib or Mujib",
-    "The Sixty Dome Mosque, is a mosque in Bangladesh"
+    "The banknote has a picture of the historical monument Kantjiu Temple, Dinajpur",
+    "On the back of the note, a picture of Paharpur Buddhist Monastery, Naogaon, is printed"
    ],
    [
     50,
     "#b48c64",
-    "Orange Colored, Portrait of Bangabandhu Sheikh Muzibur Rahman, the Father of the Nation.,…",
-    "Picture of the famous painting Moi deya by Shilpacharza Zainul Abedin"
+    "The banknote has a picture of Ahsan Manzil, Dhaka",
+    "On the back of the note, Shilpacharya Zainul Abedin's famous painting 'Sangram' is printed"
    ],
    [
     100,
     "#5c9fb0",
-    "Portrait of Bangabandhu Sheikh Muzibur Rahman, the Father of the Nation",
-    "Picture of the Star Mosque, is a mosque located in Armanitola area, Dhaka, Bangladesh"
+    "The picture of Sixty Dome Mosque, Bagerhat and the picture of national flower water lily…",
+    "The picture of Sundarban, Bangladesh"
    ],
    [
     500,
@@ -2996,10 +3194,28 @@
     "Sambar deer, Himalayan mountains in the background"
    ],
    [
+    50,
+    "#777777",
+    "Mt",
+    "Watermark Window, Snow Leopard"
+   ],
+   [
+    100,
+    "#777777",
+    "Mount Everest",
+    "Indian Rhinoceros with its offspring among tall grass., Nepal Rastra Bank emblem"
+   ],
+   [
     500,
     "#b48e64",
     "Mt",
     "Watermark Window, Roaming Tiger"
+   ],
+   [
+    1000,
+    "#ba5e65",
+    "Mount Everest, Swayambhunath stupa & Harati temple",
+    "Two Asian Elephants"
    ]
   ],
   "map": [
@@ -3096,6 +3312,12 @@
     "Hluttaw complex, Naypyidaw"
    ],
    [
+    5000,
+    "#ba5e6d",
+    "Elephant in center",
+    "Hluttaw complex, Naypyidaw"
+   ],
+   [
     10000,
     "#599db7",
     "Symbolic elements",
@@ -3125,16 +3347,40 @@
   "mat": "Paper",
   "notes": [
    [
+    100,
+    "#ba6d5e",
+    "Naga, Statue of Buddha, King Norodom Sihamoni as a young monk",
+    "Khmer statue, Wat Preah Keo temple, Statue of Buddha, \"100\" and \"NATIONALBANKOFCAMBODIA\"…"
+   ],
+   [
     200,
     "#bb8d5d",
     "Royal arms of Cambodia, naga, King Norodom Sihamoni as a young man",
     "Preah Thineang Chan Chhaya of the Royal Palace in Phnom Penh, Paul Ducuing’s statue of…"
    ],
    [
+    500,
+    "#ba5e69",
+    "Naga, Coat of Arms of Cambodia, King Norodom Sihamoni",
+    "Neak Loeung Bridge"
+   ],
+   [
+    1000,
+    "#4c5db1",
+    "Naga head, arms, Youthful image of King Norodom Sihanouk, Royal monogram centered",
+    "Preah Tineang Tevea Vinichhay - the Royal palace Throne Hall, & \"Kinnari\""
+   ],
+   [
     2000,
     "#ba785e",
     "Royal arms of Cambodia, naga, King Norodom Sihamoni as an adult",
     "Ancient stone artifact, Prasat Tao at Sambo Prei Kuk Kampong Tom Province"
+   ],
+   [
+    5000,
+    "#ba5e74",
+    "King Sihanouk wearing beret, naga headed parapet",
+    "Bridge, and ox cart relief"
    ],
    [
     50000,
@@ -3160,8 +3406,20 @@
   "mat": "Paper",
   "notes": [
    [
+    500,
+    "#a66f47",
+    "Lao text",
+    "Lao text"
+   ],
+   [
     1000,
     "#6aac53",
+    "Lao text",
+    "Lao text"
+   ],
+   [
+    2000,
+    "#5eaaba",
     "Lao text",
     "Lao text"
    ],
@@ -3213,6 +3471,18 @@
   "mat": "Paper",
   "notes": [
    [
+    1,
+    "#cf7248",
+    "Chinthe lion in a coin, and a Paiza – a tablet of authority for the Mongol officials and…",
+    "Soyombo – the National Coat of Arms of Mongolia"
+   ],
+   [
+    5,
+    "#ca644d",
+    "Damdiny Sühbaatar was a founding member of the Mongolian People's Party and leader of the…",
+    "Mountain scenery with horses grazing in the valley"
+   ],
+   [
     10,
     "#5bb09b",
     "Damdiny Sühbaatar was a founding member of the Mongolian People's Party and leader of the…",
@@ -3223,6 +3493,12 @@
     "#b66163",
     "Damdiny Sühbaatar was a founding member of the Mongolian People's Party and leader of the…",
     "Mountain scenery with horses grazing in the valley"
+   ],
+   [
+    50,
+    "#ba7f5e",
+    "Damdiny Sühbaatar was a founding member of the Mongolian People's Party and leader of the…",
+    "Mountain scenery with horses grazing in a valley"
    ],
    [
     100,
@@ -3241,6 +3517,18 @@
     "#81837d",
     "Chingis Khaan, a Paiza – a tablet of authority for the Mongol officials and envoys, which…",
     "Multicoloured blue and orange print., Ox-drawn ger"
+   ],
+   [
+    5000,
+    "#ba5e69",
+    "Mongolian text",
+    "Mongolian text"
+   ],
+   [
+    10000,
+    "#4688a4",
+    "Chingis Khaan, a Paiza – a tablet of authority for the Mongol officials and envoys, which…",
+    "The inner square of the ancient city of Kharkhorin"
    ],
    [
     20000,
@@ -3329,6 +3617,36 @@
     "#c9794e",
     "Qurmanjan Mamatbai Qızı, the outstanding stateswoman of the Kyrgyz people, National…",
     "Minaret and mausoleum of Özğön architectural complex, one of the ancient sctructures of…"
+   ],
+   [
+    100,
+    "#5e97ba",
+    "Kyrgyz composer, improvising poet, and singer Toqtoğul Satılğan uulu, and the Tündük…",
+    "Toqtoğul Hydroelectric Power Station, Stylized microimgaes of anumals, and Peak of…"
+   ],
+   [
+    200,
+    "#bd8d5b",
+    "Kyrgyz poet and playwright Alıqul Osmonov",
+    "A poetry verse by Alıqul Osmonova devoted to Isıq Qöl, and Isıq Qöl lake scene"
+   ],
+   [
+    500,
+    "#ba5e67",
+    "Sayaqbay Qaralaev - great storyteller of the epic \"Manas\"",
+    "Manas Mausoleum in Talas"
+   ],
+   [
+    1000,
+    "#408595",
+    "Jusup Balasağın, was a poet, statesman, vizier, and philosopher",
+    "\"Throne of Solomon\" monument on Sulaiman-Too Sacred Mountain"
+   ],
+   [
+    5000,
+    "#409578",
+    "Süymönkul Çokmorov, was a Kyrgyz film actor",
+    "Ala-Too Square, and Fortress"
    ]
   ],
   "map": [
@@ -3391,7 +3709,7 @@
   "issuer": "",
   "region": "Asia",
   "series": "Current notes",
-  "year": 2015,
+  "year": 2025,
   "mat": "Polymer",
   "notes": [
    [
@@ -3423,6 +3741,18 @@
     "#bf5965",
     "Colouration predominantly red and pink, with details in green., Group of locals in…",
     "Early Dhivehi scripture"
+   ],
+   [
+    500,
+    "#d59442",
+    "The act of wood carving",
+    "Traditional hand carved vase with lacquer work detailing"
+   ],
+   [
+    1000,
+    "#5eb2ba",
+    "Green turtle",
+    "Whale shark"
    ]
   ],
   "map": [
@@ -3442,6 +3772,18 @@
   "mat": "Paper",
   "notes": [
    [
+    1,
+    "#cd4a5b",
+    "Ruhollah Khomeini",
+    "Tomb of Avicenna in Hamadan"
+   ],
+   [
+    2,
+    "#5e9bba",
+    "Ruhollah Khomeini",
+    "A poem by Shahriar in Farsi letters, Mausoleum of Poets in Tabriz"
+   ],
+   [
     5,
     "#b464ab",
     "Ruhollah Khomeini",
@@ -3456,7 +3798,7 @@
    [
     50,
     "#bf7358",
-    "Brown-red colours and the dome of Imam Reza mosque, Mashad",
+    "Imam Reza Holy Shrine, Mashad",
     "Mount Damavand"
    ],
    [
@@ -3482,6 +3824,48 @@
     "#b56276",
     "Jameh Mosque, Yazd",
     "Arg-e Bam Fortress, Bam"
+   ],
+   [
+    5000,
+    "#ba6b5e",
+    "Ruhollah Khomeini",
+    "Ancient painted bowl and plate"
+   ],
+   [
+    10000,
+    "#95bd5b",
+    "Ayatollah Ruhollah Khomeini",
+    "Tomb of Hafez, Shiraz"
+   ],
+   [
+    20000,
+    "#4b8fb0",
+    "Blue and green Colors",
+    "Aghazadeh Mansion wind catchers in Abarkooh"
+   ],
+   [
+    50000,
+    "#97439c",
+    "Portrait of Ayatollah Ruhollah Khomeini",
+    "Map of Iran with Atom symbol, quote in Persian from the prophet Mohammed, and \"Persian…"
+   ],
+   [
+    100000,
+    "#b8ba5e",
+    "Ayatollah Ruhollah Khomeini",
+    "Tomb of Saadi, Shiraz, text \"Human beings are members of a whole, in creation of one…"
+   ],
+   [
+    500000,
+    "#ba5e81",
+    "Purple and yellow print., Imam Reza Holy Shrine entrance, dome with flag, and minaret in…",
+    "Purple and yellow print., Flying dove, Esmail Talayi fountain in the shrine’s court"
+   ],
+   [
+    1000000,
+    "#5e99ba",
+    "—",
+    "—"
    ],
    [
     2000000,
@@ -3511,6 +3895,18 @@
     "#948f84",
     "Astrolabe",
     "Minaret of the Great Mosque of Samarra is a mosque from the 9th century CE located in…"
+   ],
+   [
+    500,
+    "#9eba5e",
+    "Dukan Dam (multi-purpose concrete arch dam in As Sulaymaniyah Governorate, Kurdistan…",
+    "Al-thawr al-mugannah"
+   ],
+   [
+    1000,
+    "#b0714b",
+    "Abbasid gold Dinar coin by Caliph Abd al-Malik ibn Marwan",
+    "Al-Mustansiriya School, Baghdad"
    ],
    [
     5000,
@@ -3553,6 +3949,12 @@
   "year": 2023,
   "mat": "Paper & polymer",
   "notes": [
+   [
+    1,
+    "#afba5e",
+    "7th century Amawi gold dinar",
+    "The building of the headquarters of the Saudi Arabian Monetary Agency and the arms of…"
+   ],
    [
     5,
     "#a24e7e",
@@ -3611,6 +4013,12 @@
     "#55ad72",
     "Green color banknote., Sheikh Zayed Grand Mosque, Abu Dhabi at front",
     "Green colour banknote., In the middle - Khor Fakkan Amphitheatre, a cultural landmark in…"
+   ],
+   [
+    20,
+    "#51b4a4",
+    "Coat of Arms of the UAE",
+    "Scene of a traditional trading Dhow ship sailing in the sea"
    ],
    [
     50,
@@ -3719,10 +4127,22 @@
   "mat": "Paper",
   "notes": [
    [
+    1,
+    "#ba6d5e",
+    "At Left - The Grand Mosque is the largest and the official mosque in the country of Kuwait",
+    "Illustration of many influences of Ancient Greek Civilization in Kuwait's, island of…"
+   ],
+   [
     5,
     "#6e64b4",
     "Central bank of Kuwait headquarters, arms, dhow",
     "Oil tanker, refinery"
+   ],
+   [
+    10,
+    "#b75759",
+    "Arms, National Assembly building, dhow",
+    "Camel, falcon"
    ],
    [
     20,
@@ -3817,6 +4237,12 @@
     "#5093a6",
     "King Hussein at Right., Middle: The King Abdullah I Mosque in Amman, Jordan",
     "Dome of the Rock, Jerusalem, Part of Masjid-ul-Aqsa can be seen"
+   ],
+   [
+    50,
+    "#b14c6c",
+    "King Abdullah II",
+    "Desert landscape from Wadi Rum in southern Jordan., An ornament, 1443H ١٤٤٣ هـ, 2022 ٢٠٢٢"
    ]
   ],
   "map": [
@@ -3885,9 +4311,57 @@
   "issuer": "",
   "region": "Middle East",
   "series": "Current notes",
-  "year": 2019,
+  "year": 2025,
   "mat": "Paper",
   "notes": [
+   [
+    10,
+    "#777777",
+    "Red, pink, yellow, and orange., Arabic text",
+    "English text., Three five-pointed stars arched above Central Bank of Syria headquarters…"
+   ],
+   [
+    25,
+    "#777777",
+    "Blue, green, and red., Arabic text",
+    "English text., Central Bank of Syria headquarters and Dome of the Treasury of the Umayyad…"
+   ],
+   [
+    50,
+    "#777777",
+    "Orange, red, yellow, purple, and blue., Arabic text",
+    "English text., Central Bank of Syria headquarters and Dome of the Treasury of the Umayyad…"
+   ],
+   [
+    100,
+    "#777777",
+    "Purple, blue, red, and black., Arabic text",
+    "English text., Central Bank of Syria headquarters and Dome of the Treasury of the Umayyad…"
+   ],
+   [
+    200,
+    "#777777",
+    "Green, yellow, and tan., Arabic text",
+    "English text., Central Bank of Syria headquarters and Dome of the Treasury of the Umayyad…"
+   ],
+   [
+    500,
+    "#777777",
+    "Brown, yellow, blue, and gray., Arabic text",
+    "English text., Central Bank of Syria headquarters and Dome of the Treasury of the Umayyad…"
+   ],
+   [
+    1000,
+    "#b1ba5e",
+    "Bosra amphitheater",
+    "Mosaic of grape harvest in Roman ruins of As-Suwayda, olive branches"
+   ],
+   [
+    2000,
+    "#b34f8c",
+    "In the middle - The Umayyad Mosque, also known as the Great Mosque of Damascus, located…",
+    "Torwards the left, the picture of the People's Council of Syria in Damascus"
+   ],
    [
     5000,
     "#b48864",
@@ -3898,8 +4372,7 @@
   "map": [
    "760"
   ],
-  "code": "SY",
-  "partial": true
+  "code": "SY"
  },
  {
   "iso": "EG",
@@ -4009,21 +4482,38 @@
   "issuer": "",
   "region": "Africa",
   "series": "Current notes",
-  "year": 2020,
+  "year": 2022,
   "mat": "Paper",
   "notes": [
+   [
+    5,
+    "#777777",
+    "Green",
+    "French text"
+   ],
    [
     10,
     "#64a2b4",
     "Blue",
     "Berbere Pottery & Jewelry"
+   ],
+   [
+    20,
+    "#777777",
+    "Red-pink color",
+    "French text, aerial view and close-up of Roman amphitheatre in El Jem, Corinthian column"
+   ],
+   [
+    50,
+    "#777777",
+    "Brown",
+    "French text"
    ]
   ],
   "map": [
    "788"
   ],
-  "code": "TN",
-  "partial": true
+  "code": "TN"
  },
  {
   "iso": "NG",
@@ -4101,6 +4591,12 @@
   "year": 2020,
   "mat": "Paper",
   "notes": [
+   [
+    5,
+    "#4785a5",
+    "Man picking coffee beans",
+    "Kudu, caracal and Semien Mountains"
+   ],
    [
     10,
     "#82b464",
@@ -4184,6 +4680,18 @@
   "mat": "Paper",
   "notes": [
    [
+    1000,
+    "#777777",
+    "Nature scene",
+    "Antelope inside outline of country"
+   ],
+   [
+    2000,
+    "#777777",
+    "See Numista",
+    "See Numista"
+   ],
+   [
     5000,
     "#81b261",
     "Multiple shades of green coloring, World War II monument",
@@ -4194,13 +4702,24 @@
     "#b46485",
     "Statue",
     "Border map of Uganda"
+   ],
+   [
+    20000,
+    "#777777",
+    "\"Social-Economic Growth of Kampala City\", Centenary Park, Kampala",
+    "National Independence Statue in Kampala, Watusi cattle"
+   ],
+   [
+    50000,
+    "#777777",
+    "Stride Monument’ in Kampala, the Bwindi tropical rain forest in the front",
+    "Silver back Gorillas, National Independence statue in Kampala"
    ]
   ],
   "map": [
    "800"
   ],
-  "code": "UG",
-  "partial": true
+  "code": "UG"
  },
  {
   "iso": "BI",
@@ -4210,9 +4729,15 @@
   "issuer": "",
   "region": "Africa",
   "series": "Current notes",
-  "year": 2021,
+  "year": 2022,
   "mat": "Paper",
   "notes": [
+   [
+    100,
+    "#53c57e",
+    "Front-facing bust of Prince Rwagasore",
+    "Four men building a house"
+   ],
    [
     500,
     "#c79050",
@@ -4230,13 +4755,24 @@
     "#b46477",
     "Pineapple plant and fruit",
     "Map of Burundi with man harvesting tea"
+   ],
+   [
+    5000,
+    "#777777",
+    "Dancers with drums",
+    "Map of Burundi with mountainous landscape"
+   ],
+   [
+    10000,
+    "#ba605e",
+    "Front facing busts of Prince Rwagasore and President Melchior Ndadaye",
+    "Map of Burundi with plants"
    ]
   ],
   "map": [
    "108"
   ],
-  "code": "BI",
-  "partial": true
+  "code": "BI"
  },
  {
   "iso": "CD",
@@ -4254,6 +4790,12 @@
     "#b46c64",
     "Tshokwe female mask \"Mwana Pwo\"",
     "Fishermen village on Congo river"
+   ],
+   [
+    100,
+    "#bb5c68",
+    "African Bush Elephant at Virunga National Park",
+    "High voltage power lines"
    ],
    [
     200,
@@ -4352,7 +4894,7 @@
   "issuer": "",
   "region": "Africa",
   "series": "Current notes",
-  "year": 2018,
+  "year": 2024,
   "mat": "Paper",
   "notes": [
    [
@@ -4390,6 +4932,18 @@
     "#b49664",
     "Fish eagle, tree",
     "Cape Buffalo, National Assembly, Liberty monument"
+   ],
+   [
+    200,
+    "#777777",
+    "Brown and purple print",
+    "English text., Herd of elephants and ing’ombre ilede tree"
+   ],
+   [
+    500,
+    "#777777",
+    "Purple and green print",
+    "English text., Pride of lions and acadia tree"
    ]
   ],
   "map": [
@@ -4408,6 +4962,18 @@
   "year": 2026,
   "mat": "Paper",
   "notes": [
+   [
+    2,
+    "#98ba5e",
+    "Chiremba Balancing Rocks in Matopos National Park, and Number 2 in colour-shifting paint",
+    "Eternal Flame of Independence monument, and Parliament House in Harare"
+   ],
+   [
+    5,
+    "#b45160",
+    "Chiremba Balancing Rocks in Matopos National Park, and Number 5 in colour-shifting paint",
+    "Three giraffes next to trees"
+   ],
    [
     10,
     "#ba5d60",
@@ -4431,6 +4997,12 @@
     "#b49964",
     "Chiremba Balancing Rocks in Matopos National Park",
     "The Big Baobab Tree at Victoria Falls, and The conical tower inside the Great Enclosure…"
+   ],
+   [
+    500000000,
+    "#c65259",
+    "Logo of the Reserve Bank of Zimbabwe",
+    "Tigerfish, and Kariba Dam on Zambezi River"
    ]
   ],
   "map": [
@@ -4519,13 +5091,36 @@
     "#94b464",
     "President Mokgweetsi Masisi, Coat of arms of Botswana",
     "Parliament building, Gaborone"
+   ],
+   [
+    20,
+    "#bd5e5b",
+    "Dr",
+    "Mining conveyors"
+   ],
+   [
+    50,
+    "#b8765a",
+    "The banknote is brown with the portrait of Sir Seretse Khama, the founding president of…",
+    "The picture is of the Okavango Delta swamps, featuring a man on a mokoro and a fish eagle"
+   ],
+   [
+    100,
+    "#4c91b2",
+    "The banknote is blue with the portrait of the three chiefs who travelled to Britain in…",
+    "The picture is an open pit diamond mine and a diamond sorter examining a rough diamond"
+   ],
+   [
+    200,
+    "#4883a9",
+    "The banknote is purple with the art work of a woman teaching pupils",
+    "On the reverse side, there is a picture of a herd of zebras at a waterhole"
    ]
   ],
   "map": [
    "072"
   ],
-  "code": "BW",
-  "partial": true
+  "code": "BW"
  },
  {
   "iso": "NA",
@@ -4586,6 +5181,24 @@
   "mat": "Paper",
   "notes": [
    [
+    10,
+    "#b75877",
+    "English and Swazi text",
+    "English text"
+   ],
+   [
+    20,
+    "#645cb9",
+    "English and Swazi text",
+    "English text"
+   ],
+   [
+    50,
+    "#ba5e6b",
+    "King Mswati III",
+    "Central Bank of eSwatini building"
+   ],
+   [
     200,
     "#b48064",
     "Orange",
@@ -4595,8 +5208,7 @@
   "map": [
    "748"
   ],
-  "code": "SZ",
-  "partial": true
+  "code": "SZ"
  },
  {
   "iso": "MG",
@@ -4610,23 +5222,58 @@
   "mat": "Paper",
   "notes": [
    [
+    100,
+    "#777777",
+    "Ambozontany cathedral and the view of Fianarantsoa",
+    "Madagascar poison frog"
+   ],
+   [
+    200,
+    "#777777",
+    "Waterfall in the Montagne d'Ambre National Park",
+    "Endemic Madagascar palm at Nosy Hara National Park"
+   ],
+   [
     500,
     "#bd945b",
     "Royal Hill of Ambohimanga, Antananarivo",
     "Tsingy Rouge, a stone formation of red laterite formed by erosion of the Irodo River in…"
    ],
    [
+    1000,
+    "#cec24a",
+    "Kamoro bridge, comet moth, and birds",
+    "Rock formation \"La Reine de l'Isalo\" in Isalo National Park and comet moth"
+   ],
+   [
     2000,
     "#b69f61",
     "Lemur",
     "Carnivorous plant"
+   ],
+   [
+    5000,
+    "#777777",
+    "Waterfall of Ranomafana Park in the province of Fianarantsoa",
+    "Humpback whale diving near Sainte-Marie"
+   ],
+   [
+    10000,
+    "#777777",
+    "Port of Ehoala in the province of Tuléar, turtle with changing color in bottom",
+    "Valiha and various Zafimaniry products in carved wood"
+   ],
+   [
+    20000,
+    "#777777",
+    "Ambatovy nickel mine, color-changing stylized Green Seaturtle in lower right",
+    "Rice, vanilla, lychees, pepper, rice field"
    ]
   ],
   "map": [
    "450"
   ],
-  "code": "MG",
-  "partial": true
+  "code": "MG"
  },
  {
   "iso": "MU",
@@ -4644,6 +5291,12 @@
     "#b48364",
     "Coat of arms, Sir Moilin, Jean ah-Chuen",
     "Building façade"
+   ],
+   [
+    50,
+    "#4570a2",
+    "—",
+    "Dodo bird, Le Caudan waterfront buildings, Le Caudan waterfront, Port Louis"
    ],
    [
     100,
@@ -4668,6 +5321,12 @@
     "#b46474",
     "Sir Charles Gaetan Duval",
     "The State Chateau de Reduit – the official residence of the president of Mauritius"
+   ],
+   [
+    2000,
+    "#b65d55",
+    "Sir Seewoosagur Ramgoolam",
+    "Man and ox cart"
    ]
   ],
   "map": [
@@ -4683,21 +5342,74 @@
   "issuer": "",
   "region": "Africa",
   "series": "Current notes",
-  "year": 2019,
+  "year": 2025,
   "mat": "Paper",
   "notes": [
+   [
+    2,
+    "#b5a752",
+    "Front: Traditional Sudanese Pottery:, *Jebena: You can see the distinct long-necked…",
+    "Musical instruments and music scores"
+   ],
+   [
+    5,
+    "#5ea2ba",
+    "Ornate wall, satellite",
+    "Hydroelectric dam"
+   ],
+   [
+    10,
+    "#5eba9d",
+    "Tree, Camel & Zebu",
+    "People's Palace, Khartoum"
+   ],
+   [
+    20,
+    "#ba6e5e",
+    "Ancient oil extraction machinery and Oil derrick / Nubian pyramids of Sudan near Meroë…",
+    "Ancient Oil refinery, Radio satellite antennas / Central Bank of Sudan Logo, Fruits and…"
+   ],
+   [
+    50,
+    "#ba5e73",
+    "Gold bars along with a map of Sudan",
+    "At centre, a scene of a fisherman using a net from a boat along with one other boat"
+   ],
+   [
+    100,
+    "#ba6e5e",
+    "The forgotten Nubian pyramids of Sudan near Meroë",
+    "Merowe hydroelectric dam - river Nile, that opened in 2009"
+   ],
+   [
+    200,
+    "#cbc74c",
+    "Rural houses and urban building, Omron ring on either side of security strip",
+    "Top right - symbol of Central Bank of Sudan"
+   ],
+   [
+    500,
+    "#777777",
+    "Blue, violet, and black., Old City Gate of Suakin as registration device",
+    "Al-Mogran confluence of Blue Nile and White Nile in Khartoum"
+   ],
    [
     1000,
     "#64a7b4",
     "Grain silos",
     "Sorghum plant, waterfall, farmers plowing field with cattle"
+   ],
+   [
+    2000,
+    "#777777",
+    "Green, yellow, and black., Cotton boll as registration device",
+    "Archeological ruins of Roman kiosk in Naqa"
    ]
   ],
   "map": [
    "729"
   ],
-  "code": "SD",
-  "partial": true
+  "code": "SD"
  },
  {
   "iso": "SS",
@@ -4710,6 +5422,36 @@
   "year": 2020,
   "mat": "Paper",
   "notes": [
+   [
+    5,
+    "#bb5d67",
+    "Portrait of Dr",
+    "Sanga Juba cattle of the Dinka people"
+   ],
+   [
+    10,
+    "#46a489",
+    "Dr",
+    "—"
+   ],
+   [
+    20,
+    "#ba785e",
+    "At left, a portrait of Dr",
+    "Picture of two Oryx antelopes, and an Oil derrick"
+   ],
+   [
+    50,
+    "#95408c",
+    "At left, the portrait of Dr",
+    "Scene of four elephants of varying sizes on a grassland"
+   ],
+   [
+    100,
+    "#578db7",
+    "Dr",
+    "Lion, and Waterfall"
+   ],
    [
     500,
     "#aca652",
@@ -4726,8 +5468,7 @@
   "map": [
    "728"
   ],
-  "code": "SS",
-  "partial": true
+  "code": "SS"
  },
  {
   "iso": "GM",
@@ -4757,6 +5498,12 @@
     "#6196b7",
     "Bird",
     "Men working on milling machine"
+   ],
+   [
+    25,
+    "#5ebab3",
+    "Carmine bee eater",
+    "Government house, Banjul"
    ],
    [
     50,
@@ -4794,6 +5541,36 @@
   "mat": "Paper",
   "notes": [
    [
+    100,
+    "#ba765e",
+    "Smiling Guinean African woman wearing a headdress",
+    "Banana harvesting scene"
+   ],
+   [
+    500,
+    "#bab55e",
+    "On the left, portrait of smiling Guinean woman with headscarf and hoop earrings",
+    "A mining conveyor"
+   ],
+   [
+    1000,
+    "#ad614a",
+    "Girls",
+    "Map outline of Guinea.Drum trunks being loading"
+   ],
+   [
+    2000,
+    "#5eba80",
+    "Man wearing cap",
+    "Map of Guinea"
+   ],
+   [
+    5000,
+    "#ba5e7f",
+    "Woman, doves",
+    "Kinkon hydroelectric plant"
+   ],
+   [
     10000,
     "#ba6d5d",
     "Young male head at Left",
@@ -4809,8 +5586,7 @@
   "map": [
    "324"
   ],
-  "code": "GN",
-  "partial": true
+  "code": "GN"
  },
  {
   "iso": "SL",
@@ -4871,17 +5647,52 @@
   "mat": "Paper",
   "notes": [
    [
+    5,
+    "#b04b60",
+    "Edward James Roye",
+    "Rice harvest"
+   ],
+   [
+    10,
+    "#405095",
+    "Blue and yellow",
+    "Central Bank arms"
+   ],
+   [
+    20,
+    "#9d4365",
+    "William V.S",
+    "Seal of the Central Bank of Liberia, Market Scene"
+   ],
+   [
+    50,
+    "#b6566e",
+    "President Samuel Kayon Doe",
+    "Seal of the Central Bank of Liberia, man trimming oil palm tree"
+   ],
+   [
+    100,
+    "#5a9740",
+    "Encircled portrait of President William Richard Tolbert Jr",
+    "Market woman with a depiction of the obverse and reverse of a 1969 Liberia 50 Cent coin"
+   ],
+   [
     500,
     "#4d54a1",
     "Men and a woman",
     "Hippopotamus and its child and the Seal of the Central Bank of Liberia"
+   ],
+   [
+    1000,
+    "#43759d",
+    "Sixteen tribal masks of Liberia",
+    "Seal of the Central Bank of Liberia, Capitol building in Monrovia"
    ]
   ],
   "map": [
    "430"
   ],
-  "code": "LR",
-  "partial": true
+  "code": "LR"
  },
  {
   "iso": "ST",
@@ -4907,17 +5718,64 @@
     "Map of country lower center"
    ],
    [
+    20,
+    "#46a464",
+    "Charaxes barnsi butterfly",
+    "Map of Sao Tome and Principe, tree frog"
+   ],
+   [
+    50,
+    "#9c5b42",
+    "Arms, charaxes lemosi butterfly, Banco Central building",
+    "Map of São Tomé and Príncipe, tchintchinchólò bird"
+   ],
+   [
+    100,
+    "#45a195",
+    "Arms, charaxes odysseus butterfly, Banco Central building",
+    "Map of São Tomé and Príncipe, macaco de S"
+   ],
+   [
     200,
     "#4f8aa5",
     "Rei Amador",
     "Map of São Tomé and Príncipe, chibi-ficha Príncipe sunbird"
+   ],
+   [
+    5000,
+    "#ba655e",
+    "Papa Figo bird",
+    "Former Hospital at the Roça Agostinho Neto"
+   ],
+   [
+    10000,
+    "#b16d4c",
+    "Emerald Cuckoo",
+    "Bridge over river"
+   ],
+   [
+    20000,
+    "#ba605e",
+    "Sao Tome Oriole",
+    "Beach scene"
+   ],
+   [
+    50000,
+    "#b66956",
+    "Black-winged Kingfisher",
+    "Central Bank building"
+   ],
+   [
+    100000,
+    "#4bb072",
+    "At right, a portrait of poet Francisco José Tenreiro",
+    "A scene of costumed men with shields in front of the Floripes monument during a…"
    ]
   ],
   "map": [
    "678"
   ],
-  "code": "ST",
-  "partial": true
+  "code": "ST"
  },
  {
   "iso": "MR",
@@ -4937,23 +5795,52 @@
     "Geological wonder of Guelb Errichât"
    ],
    [
+    50,
+    "#955e40",
+    "Ibn Abbas Mosque in Nouakchott",
+    "Musical instruments and teapot"
+   ],
+   [
     100,
     "#77ac53",
     "The Grand Mosque of Oualata, Mauritania",
     "Crescent, Cattle, and Open book in see through window"
    ],
    [
+    200,
+    "#957640",
+    "Ouadane Mosque, Adrar Region, Mauritania",
+    "Camels, Tree, Book"
+   ],
+   [
     500,
     "#5fa8b2",
     "Tichit Mosque",
     "Trawlers, fish"
+   ],
+   [
+    1000,
+    "#b9785b",
+    "Chinguetti Mosque",
+    "Locomotive of an ore train"
+   ],
+   [
+    2000,
+    "#5a83b8",
+    "Geometric and ornamental designs with native motive",
+    "Camel"
+   ],
+   [
+    5000,
+    "#b45950",
+    "Ibn Abbas Mosque in Nouakchott",
+    "Iron ore transport terminal in Nouadhibou"
    ]
   ],
   "map": [
    "478"
   ],
-  "code": "MR",
-  "partial": true
+  "code": "MR"
  },
  {
   "iso": "KM",
@@ -4963,7 +5850,7 @@
   "issuer": "",
   "region": "Africa",
   "series": "Current notes",
-  "year": 2006,
+  "year": 2025,
   "mat": "Paper",
   "notes": [
    [
@@ -4987,8 +5874,14 @@
    [
     5000,
     "#b4647c",
-    "Saïd Mohamed Cheikh",
-    "Mature tree near the beach, Excerpt from the poem 'Destinée' by Mbaye Trambwe,…"
+    "Purple",
+    "Arabic and French text"
+   ],
+   [
+    10000,
+    "#777777",
+    "Yellow",
+    "Arabic and French text"
    ]
   ],
   "map": [
@@ -5061,10 +5954,28 @@
     "A Mount Hagen axe, a kula arm band from Milne Bay, engraved dogs' teeth from…"
    ],
    [
+    5,
+    "#514095",
+    "Parliament building, Port Moresby",
+    "Mask"
+   ],
+   [
     10,
     "#859384",
     "The main design elements on the front are the Parliament House and the National Crest of…",
     "The main design elements on the back are a Tami Bowl, Bird of Paradise feathers, a…"
+   ],
+   [
+    20,
+    "#ba6d5e",
+    "Coat of arms with bird of paradise perched on Kundu drum and ceremonial spear",
+    "Boar head"
+   ],
+   [
+    50,
+    "#c89e50",
+    "Prime Minister Michael Somare",
+    "Parliament building, Port Moresby"
    ],
    [
     100,
@@ -5076,8 +5987,7 @@
   "map": [
    "598"
   ],
-  "code": "PG",
-  "partial": true
+  "code": "PG"
  },
  {
   "iso": "PE",
@@ -5124,8 +6034,7 @@
   "map": [
    "604"
   ],
-  "code": "PE",
-  "partial": false
+  "code": "PE"
  },
  {
   "iso": "BO",
@@ -5172,8 +6081,7 @@
   "map": [
    "068"
   ],
-  "code": "BO",
-  "partial": false
+  "code": "BO"
  },
  {
   "iso": "NI",
@@ -5232,8 +6140,7 @@
   "map": [
    "558"
   ],
-  "code": "NI",
-  "partial": false
+  "code": "NI"
  },
  {
   "iso": "BM",
@@ -5246,6 +6153,18 @@
   "year": 2012,
   "mat": "Paper",
   "notes": [
+   [
+    2,
+    "#5e8fba",
+    "King Charles III",
+    "—"
+   ],
+   [
+    5,
+    "#ba5e94",
+    "King Charles III",
+    "—"
+   ],
    [
     20,
     "#64b476",
@@ -5268,8 +6187,7 @@
   "map": [
    "060"
   ],
-  "code": "BM",
-  "partial": true
+  "code": "BM"
  },
  {
   "iso": "AW",
@@ -5316,8 +6234,7 @@
   "map": [
    "533"
   ],
-  "code": "AW",
-  "partial": false
+  "code": "AW"
  },
  {
   "iso": "MD",
@@ -5382,8 +6299,7 @@
   "map": [
    "498"
   ],
-  "code": "MD",
-  "partial": false
+  "code": "MD"
  },
  {
   "code": "CR",
@@ -5618,8 +6534,7 @@
   "map": [
    "832"
   ],
-  "code": "JE",
-  "partial": false
+  "code": "JE"
  },
  {
   "iso": "GG",
@@ -5660,8 +6575,7 @@
   "map": [
    "831"
   ],
-  "code": "GG",
-  "partial": false
+  "code": "GG"
  },
  {
   "iso": "IM",
@@ -5674,6 +6588,12 @@
   "year": 2013,
   "mat": "Paper",
   "notes": [
+   [
+    5,
+    "#407897",
+    "Queen Elizabeth II",
+    "Gray-green"
+   ],
    [
     10,
     "#b38161",
@@ -5690,8 +6610,7 @@
   "map": [
    "833"
   ],
-  "code": "IM",
-  "partial": true
+  "code": "IM"
  },
  {
   "iso": "GI",
@@ -5738,8 +6657,7 @@
   "map": [
    "292"
   ],
-  "code": "GI",
-  "partial": false
+  "code": "GI"
  },
  {
   "iso": "FK",
@@ -5774,8 +6692,7 @@
   "map": [
    "238"
   ],
-  "code": "FK",
-  "partial": true
+  "code": "FK"
  },
  {
   "iso": "SH",
@@ -5810,8 +6727,7 @@
   "map": [
    "654"
   ],
-  "code": "SH",
-  "partial": true
+  "code": "SH"
  },
  {
   "iso": "FO",
@@ -5858,8 +6774,7 @@
   "map": [
    "234"
   ],
-  "code": "FO",
-  "partial": false
+  "code": "FO"
  },
  {
   "iso": "CK",
@@ -5882,8 +6797,7 @@
   "map": [
    "184"
   ],
-  "code": "CK",
-  "partial": true
+  "code": "CK"
  },
  {
   "iso": null,
@@ -5896,6 +6810,18 @@
   "year": 2021,
   "mat": "Polymer",
   "notes": [
+   [
+    5,
+    "#5e97ba",
+    "Vertical design of flying geese, flowers and a butterfly",
+    "Vertical design of flying geese, a boat and people on a beach"
+   ],
+   [
+    10,
+    "#954e40",
+    "Hare at top, Flowers",
+    "Farmers and horses ploughing Ulster Glade potato fields"
+   ],
    [
     20,
     "#814590",
@@ -5910,8 +6836,7 @@
    ]
   ],
   "map": [],
-  "code": "NIR",
-  "partial": true
+  "code": "NIR"
  },
  {
   "iso": "KY",
@@ -5965,7 +6890,6 @@
    "136"
   ],
   "code": "KY",
-  "partial": false,
   "info": "A King Charles III polymer series is being designed; these notes remain current until it is issued."
  },
  {
@@ -6025,8 +6949,7 @@
   "map": [
    "332"
   ],
-  "code": "HT",
-  "partial": false
+  "code": "HT"
  },
  {
   "iso": "GY",
@@ -6073,8 +6996,7 @@
   "map": [
    "328"
   ],
-  "code": "GY",
-  "partial": false
+  "code": "GY"
  },
  {
   "iso": "BB",
@@ -6127,8 +7049,7 @@
   "map": [
    "052"
   ],
-  "code": "BB",
-  "partial": false
+  "code": "BB"
  },
  {
   "iso": null,
@@ -6182,8 +7103,7 @@
    "660",
    "500"
   ],
-  "code": "XCD",
-  "partial": false
+  "code": "XCD"
  },
  {
   "iso": "BA",
@@ -6231,7 +7151,6 @@
    "070"
   ],
   "code": "BA",
-  "partial": false,
   "info": "10 to 100 KM notes also exist in a Republika Srpska version with different writers; both circulate nationwide."
  },
  {
@@ -6285,8 +7204,7 @@
   "map": [
    "268"
   ],
-  "code": "GE",
-  "partial": false
+  "code": "GE"
  },
  {
   "iso": "AM",
@@ -6339,8 +7257,7 @@
   "map": [
    "051"
   ],
-  "code": "AM",
-  "partial": false
+  "code": "AM"
  },
  {
   "iso": "AF",
@@ -6393,8 +7310,7 @@
   "map": [
    "004"
   ],
-  "code": "AF",
-  "partial": false
+  "code": "AF"
  },
  {
   "iso": "UZ",
@@ -6453,8 +7369,7 @@
   "map": [
    "860"
   ],
-  "code": "UZ",
-  "partial": false
+  "code": "UZ"
  },
  {
   "iso": "TJ",
@@ -6525,8 +7440,7 @@
   "map": [
    "762"
   ],
-  "code": "TJ",
-  "partial": false
+  "code": "TJ"
  },
  {
   "iso": "TM",
@@ -6579,8 +7493,7 @@
   "map": [
    "795"
   ],
-  "code": "TM",
-  "partial": false
+  "code": "TM"
  },
  {
   "iso": "KP",
@@ -6627,8 +7540,7 @@
   "map": [
    "408"
   ],
-  "code": "KP",
-  "partial": false
+  "code": "KP"
  },
  {
   "iso": "BH",
@@ -6675,8 +7587,7 @@
   "map": [
    "048"
   ],
-  "code": "BH",
-  "partial": false
+  "code": "BH"
  },
  {
   "iso": "YE",
@@ -6686,7 +7597,7 @@
   "issuer": "",
   "region": "Middle East",
   "series": "Current notes",
-  "year": 2017,
+  "year": 2025,
   "mat": "Paper",
   "notes": [
    [
@@ -6698,8 +7609,8 @@
    [
     200,
     "#3a7a6a",
-    "—",
-    "—"
+    "Pink, light blue, yellow, and black., Arabic text",
+    "English text"
    ],
    [
     250,
@@ -6724,7 +7635,6 @@
    "887"
   ],
   "code": "YE",
-  "partial": false,
   "info": "The Aden central bank and authorities in Sana'a issue different notes; the rial is the same currency."
  },
  {
@@ -6760,8 +7670,7 @@
   "map": [
    "012"
   ],
-  "code": "DZ",
-  "partial": false
+  "code": "DZ"
  },
  {
   "iso": "LY",
@@ -6774,6 +7683,12 @@
   "year": 2025,
   "mat": "Paper & polymer",
   "notes": [
+   [
+    1,
+    "#ba5e81",
+    "Purple, violet, and multicolor print",
+    "Purple, violet, and multicolor print., Libyan flag with a flock of doves in flight"
+   ],
    [
     5,
     "#7a5aa0",
@@ -6789,15 +7704,20 @@
    [
     20,
     "#a05a3a",
-    "—",
-    "—"
+    "Arabic text",
+    "English text"
+   ],
+   [
+    50,
+    "#5eba6d",
+    "1922 Italian lighthouse in Benghazi",
+    "Rock arch in Tadrart Acacus"
    ]
   ],
   "map": [
    "434"
   ],
   "code": "LY",
-  "partial": false,
   "info": "The 50-dinar note was withdrawn in 2025."
  },
  {
@@ -6864,7 +7784,6 @@
    "288"
   ],
   "code": "GH",
-  "partial": false,
   "info": "The Heritage Series enters circulation on 1 December 2026. Earlier cedi notes remain legal tender."
  },
  {
@@ -6906,8 +7825,7 @@
   "map": [
    "646"
   ],
-  "code": "RW",
-  "partial": false
+  "code": "RW"
  },
  {
   "iso": "SO",
@@ -6931,7 +7849,6 @@
    "706"
   ],
   "code": "SO",
-  "partial": false,
   "info": "No new notes have been issued since 1991; a new series is planned."
  },
  {
@@ -6973,8 +7890,7 @@
   "map": [
    "262"
   ],
-  "code": "DJ",
-  "partial": false
+  "code": "DJ"
  },
  {
   "iso": "ER",
@@ -7027,8 +7943,7 @@
   "map": [
    "232"
   ],
-  "code": "ER",
-  "partial": false
+  "code": "ER"
  },
  {
   "iso": "MZ",
@@ -7081,8 +7996,7 @@
   "map": [
    "508"
   ],
-  "code": "MZ",
-  "partial": false
+  "code": "MZ"
  },
  {
   "iso": "LS",
@@ -7129,8 +8043,7 @@
   "map": [
    "426"
   ],
-  "code": "LS",
-  "partial": false
+  "code": "LS"
  },
  {
   "iso": "SC",
@@ -7143,6 +8056,12 @@
   "year": 2016,
   "mat": "Paper",
   "notes": [
+   [
+    10,
+    "#5a7cb8",
+    "Coco-de-Mer palm, black spotted trigger fish, arms",
+    "Cowry shells, palm fruit, Fairy terns, Hawksbill turtle"
+   ],
    [
     25,
     "#3a6ab0",
@@ -7171,8 +8090,7 @@
   "map": [
    "690"
   ],
-  "code": "SC",
-  "partial": false
+  "code": "SC"
  },
  {
   "iso": "CV",
@@ -7219,8 +8137,7 @@
   "map": [
    "132"
   ],
-  "code": "CV",
-  "partial": false
+  "code": "CV"
  },
  {
   "iso": null,
@@ -7274,8 +8191,7 @@
    "686",
    "768"
   ],
-  "code": "XOF",
-  "partial": false
+  "code": "XOF"
  },
  {
   "iso": null,
@@ -7327,8 +8243,7 @@
    "226",
    "266"
   ],
-  "code": "XAF",
-  "partial": false
+  "code": "XAF"
  },
  {
   "iso": "SB",
@@ -7338,7 +8253,7 @@
   "issuer": "",
   "region": "Oceania",
   "series": "Current notes",
-  "year": 2013,
+  "year": 2026,
   "mat": "Paper & polymer",
   "notes": [
    [
@@ -7368,15 +8283,14 @@
    [
     100,
     "#a8843a",
-    "—",
-    "—"
+    "English text",
+    "English text"
    ]
   ],
   "map": [
    "090"
   ],
-  "code": "SB",
-  "partial": false
+  "code": "SB"
  },
  {
   "iso": "VU",
@@ -7429,8 +8343,7 @@
   "map": [
    "548"
   ],
-  "code": "VU",
-  "partial": false
+  "code": "VU"
  },
  {
   "iso": "WS",
@@ -7440,9 +8353,21 @@
   "issuer": "",
   "region": "Oceania",
   "series": "Polymer series",
-  "year": 2023,
+  "year": 2025,
   "mat": "Polymer",
   "notes": [
+   [
+    1,
+    "#ba5e60",
+    "National Flag of Samoa, View of Samoan coastline from a distance, and Female weavers",
+    "National Flag of Samoa, Fishermen at sea"
+   ],
+   [
+    2,
+    "#a55346",
+    "National Coat of Arms, and View of Samoan coastline from a distance",
+    "Thatched hut, and Denomination"
+   ],
    [
     5,
     "#c04a3a",
@@ -7464,21 +8389,20 @@
    [
     50,
     "#7a5aa0",
-    "Government Building, Matagialalua",
-    "—"
+    "Government building complex at Matagialalua",
+    "Central Bank of Samoa building in Apia"
    ],
    [
     100,
     "#3a8a5a",
-    "Malietoa Tanumafili II",
-    "Mulivai Catholic Cathedral"
+    "Front-facing bust of Malietoa Tanumafili II",
+    "Cathedral of Apia"
    ]
   ],
   "map": [
    "882"
   ],
-  "code": "WS",
-  "partial": false
+  "code": "WS"
  },
  {
   "iso": "TO",
@@ -7531,8 +8455,7 @@
   "map": [
    "776"
   ],
-  "code": "TO",
-  "partial": false
+  "code": "TO"
  },
  {
   "iso": null,
@@ -7575,8 +8498,7 @@
    "540",
    "876"
   ],
-  "code": "XPF",
-  "partial": false
+  "code": "XPF"
  },
  {
   "iso": null,
